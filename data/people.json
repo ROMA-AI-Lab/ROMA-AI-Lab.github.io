@@ -177,6 +177,21 @@
       "placement": []
     },
     {
+      "name": "Jiaxing Li",
+      "slug": "jiaxing-li",
+      "role": "Undergraduate (SRTP)",
+      "email": "",
+      "site": "",
+      "avatar": "/assets/people/jiaxingli.avif",
+      "topics": ["Research Evaluation","Peer Review Mining","Scholarly Data Mining"],
+      "affiliation": "Southeast University",
+      "status": "ra",
+      "education": ["Chien-Shiung Wu College (Honors Program), Southeast University/东南大学"],
+      "selected_publications": [],
+      "awards": [],
+      "placement": []
+    },
+    {
       "name": "Dr. Yicong Li",
       "slug": "yicong-li",
       "role": "Former RA / Ph.D.",
