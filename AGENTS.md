@@ -58,8 +58,12 @@ node --check js/main.js && node --check pages/pages.js                          
 python3 -m http.server 8000        # then open http://localhost:8000
 # pages use fetch() for data; opening .html via file:// will NOT work
 
-git add -A && git commit -m "<concise message>" && git push origin main
+git add -- <explicit files only> && git commit -m "<concise message>" && git push origin main
 ```
+
+Never use `git add -A` — there are untracked housekeeping files in this clone (`.DS_Store`, `.github/`, `quiz/tools/__pycache__/`) that must not be committed.
+
+**One-command helper (recommended)**: `python3 /Users/xiangguosun/WorkBuddy/Claw/tools/site-publish.py --files <files...> --message "<msg>"` — dry-run only validates and lists the change list; add `--apply` **after** the professor approves the list to commit + push + verify. The script hard-codes two lessons: push success = the commit range returned by `git push` (never `git ls-remote` to re-check); a stale first verify = deploy window, auto-retry every 15s up to 3 rounds (not a failure).
 
 After pushing, verify the deployed files, not just the push result:
 
@@ -67,7 +71,7 @@ After pushing, verify the deployed files, not just the push result:
 curl -s --compressed "https://roma-ai-lab.site/data/people.json?ts=$(date +%s)" | head -c 200
 ```
 
-Use `--compressed` — the CDN may return gzip and raw `curl` output will fail to parse. CDN caches for a minute or two; ask the user to hard-refresh (Cmd/Ctrl+Shift+R) when checking visuals.
+Use `--compressed` — the CDN may return gzip and raw `curl` output will fail to parse. CDN caches for a minute or two; ask the user to hard-refresh (Cmd/Ctrl+Shift+R) when checking visuals. A stale first response means the deploy window (github.io refreshes first, the custom domain via EdgeOne lags ~tens of seconds) — retry after ~15s, do NOT treat it as a failed push or run `git ls-remote` to double-check.
 
 ## Git and credentials
 
