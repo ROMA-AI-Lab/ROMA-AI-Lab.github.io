@@ -718,18 +718,34 @@ footer {
     flex-wrap: wrap
 }
 
-/* Footer 备案图标：缩成“表情包”大小并与文字对齐 */
+/* Footer: copyright line + filing line, wrap cleanly on small screens */
 footer .foot-left small {
-    display: inline-flex;
-    align-items: center;
-    gap: 4px;
+    display: block;          /* 让文字自然占满可用宽度，不再被 inline-flex 挤成竖条 */
+    line-height: 1.7;
+    max-width: 100%;
+}
+
+footer .foot-left small .foot-copy,
+footer .foot-left small .foot-filing {
+    display: inline-block;   /* 每组作为整体换行，组内不拆 */
+    white-space: nowrap;
+    margin-right: 8px;
 }
 
 footer .foot-left small img {
-    width: 1.1em;     /* 和文字高度接近 */
+    display: inline-block;   /* 覆盖全局 img{display:block}，让图标像字一样紧跟文字 */
+    width: 1.1em;            /* 和文字高度接近 */
     height: 1.1em;
     object-fit: contain;
-    vertical-align: middle;
+    vertical-align: -0.18em; /* 微调与文字基线对齐 */
+    margin: 0 3px 0 0;
+}
+
+@media (max-width: 720px) {
+    .foot { align-items: flex-start; }
+    .foot-left { align-items: flex-start; }   /* 图标与文字顶部对齐 */
+    .foot-left > svg { flex: 0 0 auto; margin-top: 2px; }
+    footer { padding: 28px 0; }
 }
 
 

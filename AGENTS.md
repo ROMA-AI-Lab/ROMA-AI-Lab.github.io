@@ -65,13 +65,15 @@ Never use `git add -A` — there are untracked housekeeping files in this clone 
 
 **One-command helper (recommended)**: `python3 /Users/xiangguosun/WorkBuddy/Claw/tools/site-publish.py --files <files...> --message "<msg>"` — dry-run only validates and lists the change list; add `--apply` **after** the professor approves the list to commit + push + verify. The script hard-codes two lessons: push success = the commit range returned by `git push` (never `git ls-remote` to re-check); a stale first verify = deploy window, auto-retry every 15s up to 3 rounds (not a failure).
 
-After pushing, verify the deployed files, not just the push result:
+After pushing, verify the deployed content, not just the push result. `site-publish.py --apply` now derives a substring that is new in this diff (present in the new file, absent in the old) **before committing**, and verifies it on both hosts after push — so a hit proves the new version is live. Never hand-roll a curl/Python verification loop; use the built-in one:
 
 ```bash
-curl -s --compressed "https://roma-ai-lab.site/data/people.json?ts=$(date +%s)" | head -c 200
+# after --apply (automatic); or standalone re-check at any time:
+python3 /Users/xiangguosun/WorkBuddy/Claw/tools/site-publish.py \
+  --verify-only --expect '{"data/people.json": "Former RA / Ph.D. Student"}'
 ```
 
-Use `--compressed` — the CDN may return gzip and raw `curl` output will fail to parse. CDN caches for a minute or two; ask the user to hard-refresh (Cmd/Ctrl+Shift+R) when checking visuals. A stale first response means the deploy window (github.io refreshes first, the custom domain via EdgeOne lags ~tens of seconds) — retry after ~15s, do NOT treat it as a failed push or run `git ls-remote` to double-check.
+The helper has 5 rounds × 15s retry, cache-busting timestamps, gzip decompression, and both hosts — a stale first response is the deploy window (github.io refreshes first, EdgeOne custom domain lags ~tens of seconds), **not** a failed push. Do not treat it as failure before the retries run out, and never re-check with `git ls-remote`. If no `--expect` is given and nothing can be derived, the helper says so explicitly — it does NOT claim "verified". Ask the user to hard-refresh (Cmd/Ctrl+Shift+R) when checking visuals.
 
 ## Git and credentials
 
@@ -79,6 +81,18 @@ Use `--compressed` — the CDN may return gzip and raw `curl` output will fail t
 - Credentials live in the OS keychain. Never write tokens into any file in this repo.
 - Use a fine-grained PAT scoped to this single repository (`Contents: read and write`), never a classic token.
 - Only one session should push at a time. If two agents work on this repo concurrently, pull before committing and resolve conflicts rather than force-pushing.
+
+## Footer consistency (2026-12-18)
+
+All public pages (`index.html`, `pages/*.html`, `r/*.html`) must use the exact same footer as `index.html`: `<footer role="contentinfo">` → `<div class="container foot">` → `<div class="foot-left">` with the ROMA glyph, copyright `<span id="year">`, ICP filing `粤ICP备2025495736号`, beian icon, public-security filing `粤公网安备44030002008688号`, and the `#to-top` button. **When creating a new page, copy this entire footer block from `index.html` — do not hand-write a variant.** `404.html`, `quiz/` and `manual/` are excluded (standalone subsystems / error page).
+
+Verify before every publish:
+
+```bash
+python3 /Users/xiangguosun/WorkBuddy/Claw/tools/check-footer.py
+```
+
+Footer responsive styling lives in `css/styles.css` under `/* ----- Footer ----- */` — change it there for the whole site, never per-page.
 
 ## Rendering notes
 

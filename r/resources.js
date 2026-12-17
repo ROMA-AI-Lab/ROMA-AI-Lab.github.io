@@ -2,20 +2,6 @@
 (function () {
     const $ = (s, r = document) => r.querySelector(s);
 
-    function applySavedTheme() {
-        const saved = localStorage.getItem('roma-theme');
-        document.body.classList.toggle('light', saved === 'light');
-    }
-    function wireThemeToggle() {
-        const btn = $('#theme-toggle');
-        if (!btn) return;
-        btn.addEventListener('click', () => {
-            const toLight = !document.body.classList.contains('light');
-            document.body.classList.toggle('light', toLight);
-            localStorage.setItem('roma-theme', toLight ? 'light' : 'dark');
-        });
-    }
-
     function esc(s) {
         return String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
     }
@@ -48,9 +34,6 @@
     }
 
     async function init() {
-        applySavedTheme();
-        wireThemeToggle();
-        const y = $('#year'); if (y) y.textContent = new Date().getFullYear();
         try {
             const res = await fetch('../data/resources.json', {cache: 'no-store'});
             if (!res.ok) throw new Error('HTTP ' + res.status);
