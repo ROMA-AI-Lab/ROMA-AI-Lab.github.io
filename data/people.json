@@ -86,7 +86,11 @@
       "affiliation": "CSU → SEU",
       "status": "student",
       "education": ["B.Eng.: Central South University/中南大学. Software Engineering, 2023–2027 (GPA 90.52/100, rank 21/206)"],
-      "selected_publications": [],
+      "selected_publications": [
+        "Xinyu Zhong, Peng Lan, Zhifang Liao. Learning from Failures: Error Notebook-guided Secure Code Generation. Findings of ACL 2026. (First author)",
+        "Peng Lan, Jia-Kun Liu, Xin-Yu Zhong, Ning Gui, Ling-Feng Bao, David Lo, Zhi-Fang Liao. Delving into History: Retrieve Less but Augment More on Commit Message Generation. ACM TOSEM, 35(10), 2026. (Third author)",
+        "Lizhou Liang, Xinyu Zhong, Miao Pan, et al. EmbodiedMemory-Bench: Benchmarking Embodied Memory for Long-Horizon Embodied Tasks. AAAI 2027. (Second author)"
+      ],
       "awards": ["National Second Prize, National English Competition for College Students (2025)",
         "Provincial Third Prize, Chinese Mathematics Competition (2025)",
         "National-level Excellent Project, Undergraduate Innovation & Entrepreneurship Program (2024–2025)",
