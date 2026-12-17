@@ -1,0 +1,90 @@
+{
+  "categories": [
+    {
+      "id": "tutorials",
+      "title": "Tutorials",
+      "desc": "Tutorial proposals and materials for international conferences."
+    },
+    {
+      "id": "workshops",
+      "title": "Workshops",
+      "desc": "Workshops organized by or with ROMA Lab."
+    },
+    {
+      "id": "courses",
+      "title": "Courses",
+      "desc": "Teaching materials, lectures and tutorials for courses."
+    },
+    {
+      "id": "projects",
+      "title": "Projects",
+      "desc": "Open-source projects and research systems from ROMA Lab."
+    }
+  ],
+  "items": [
+    {
+      "title": "WWW 2027 Tutorial",
+      "category": "tutorials",
+      "href": "tutorial-www2027.html",
+      "desc": "Graph-native intelligence tutorial proposal. Materials will be added once the proposal is accepted.",
+      "badge": "In preparation",
+      "external": false
+    },
+    {
+      "title": "KDD 2027 Tutorial",
+      "category": "tutorials",
+      "href": "tutorial-kdd2027.html",
+      "desc": "Graph-native intelligence tutorial / workshop direction. Materials to follow after acceptance.",
+      "badge": "In preparation",
+      "external": false
+    },
+    {
+      "title": "KDD 2024 Tutorial",
+      "category": "tutorials",
+      "href": "https://graph-intelligence.github.io/",
+      "desc": "Graph Intelligence with LLMs and Prompt Learning — tutorial site with slides and full materials.",
+      "badge": "KDD 2024",
+      "external": true
+    },
+    {
+      "title": "ICDM 2027 Tutorial",
+      "category": "tutorials",
+      "href": "tutorial-icdm2027.html",
+      "desc": "Graph prompt tutorial (lecture style) and graph-native intelligence tutorial directions.",
+      "badge": "In preparation",
+      "external": false
+    },
+    {
+      "title": "DASFAA 2027 Tutorial",
+      "category": "tutorials",
+      "href": "tutorial-dasfaa2027.html",
+      "desc": "Two tutorial proposals on graph-native topics. Details to be added after acceptance.",
+      "badge": "In preparation",
+      "external": false
+    },
+    {
+      "title": "SGIA 2027 @ DASFAA",
+      "category": "workshops",
+      "href": "https://far03817.github.io/sgia2027/",
+      "desc": "International Workshop on Social Graphs and Intelligent Agents, co-located with DASFAA 2027 in Shenyang, China.",
+      "badge": "DASFAA 2027",
+      "external": true
+    },
+    {
+      "title": "ProG",
+      "category": "projects",
+      "href": "prog.html",
+      "desc": "A unified Python library for graph prompting: pre-training, prompting and finetuning on graphs.",
+      "badge": "Graph AGI",
+      "external": false
+    },
+    {
+      "title": "MBTI in LLM & Hypergraph",
+      "category": "projects",
+      "href": "mbti.html",
+      "desc": "Analyzing user behavior and interactions in dynamic social flows with LLMs and hypergraphs.",
+      "badge": "Personality",
+      "external": false
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+header.simple {position:sticky;top:0;z-index:40;background:var(--panel);border-bottom:1px solid var(--border)}
+header.simple .bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0}
+header.simple .left{display:flex;align-items:center;gap:10px}
+header.simple .brand{display:flex;align-items:center;gap:8px;font-weight:700}
+main{padding:32px 0}
+.detail-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.detail-head h1{margin:0 0 6px;font-size:1.9rem}
+.detail-head .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.detail-head .tags span{font-size:.75rem;padding:4px 10px;border:1px solid var(--border);border-radius:999px;color:var(--muted)}
+.status{font-size:.75rem;padding:5px 12px;border:1px solid var(--border);border-radius:999px;color:var(--muted);white-space:nowrap}
+.prose{margin-top:28px;line-height:1.75}
+.prose h2{font-size:1.2rem;margin:26px 0 10px}
+.prose p{margin:0 0 14px;color:var(--muted)}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+.cover{width:100%;max-width:760px;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--border);border-radius:14px;margin-top:22px;background:var(--card)}
+.back{margin-top:34px}

@@ -46,9 +46,10 @@
             <a data-link href="#videos" role="menuitem">RESEARCH</a>
             <a data-link href="#publications" role="menuitem">PUBLICATIONS</a>
             <a data-link href="#reputation" role="menuitem">REPUTATION</a>
-                        <a data-link href="#research" role="menuitem">PROJECT</a>
+            <!-- [PROJECT hidden 2026-12-18] <a data-link href="#research" role="menuitem">PROJECT</a> -->
             <a data-link href="#people" role="menuitem">PEOPLE</a>
             <a data-link href="#life" role="menuitem">LIFE</a>
+            <a href="r/index.html" role="menuitem">RESOURCES</a>
         </nav>
 
         <!-- controls -->
@@ -136,10 +137,11 @@
     <a data-link href="#home">Home</a>
     <a data-link href="#videos">Research</a>
     <a data-link href="#publications">Publications</a>
-    <a data-link href="#reputation" role="menuitem">Reputation</a>
-        <a data-link href="#research">Project</a>
+        <a data-link href="#reputation" role="menuitem">Reputation</a>
+        <!-- [PROJECT hidden 2026-12-18] <a data-link href="#research">Project</a> -->
     <a data-link href="#people">People</a>
     <a data-link href="#life">Life</a>
+    <a href="r/index.html">Resources</a>
     <div class="spacer"></div>
     <div class="footer">
         <button class="btn ghost" id="drawer-theme">🌓</button>
@@ -176,11 +178,13 @@
                         <div class="k" id="metric-pubs" aria-live="polite">Loading...</div>
                         <div class="meta">Publications</div>
                     </div>
+                    <!-- [PROJECT hidden 2026-12-18]
                     <div class="metric">
 
                         <div class="k" id="metric-projects" aria-live="polite">Loading...</div>
                         <div class="meta">Active Projects</div>
                     </div>
+                    -->
                     <div class="metric">
 
                         <div class="k" id="metric-members" aria-live="polite">Loading...</div>
@@ -278,7 +282,8 @@
     </div>
 </section>
 
-<!-- ======== RESEARCH ======== -->
+<!-- [PROJECT hidden 2026-12-18] 整段注释，取消注释即恢复（RESEARCH / Project 展示区）
+======== RESEARCH ========
 <section aria-labelledby="research-h" data-view="research" id="research">
     <div class="container">
         <div class="section-head">
@@ -301,6 +306,7 @@
 
     </div>
 </section>
+-->
 
 <!-- ======== PEOPLE ======== -->
 <section aria-labelledby="people-h" data-view="people" id="people">

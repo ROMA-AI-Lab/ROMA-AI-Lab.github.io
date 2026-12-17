@@ -916,7 +916,7 @@ async function loadData(){
 // Metrics
 function renderMetrics(){
     $('#metric-pubs').innerHTML     = (DATA.publications?.length ?? 0) + "<sub>total</sub>";
-    $('#metric-projects').innerHTML = (DATA.projects?.length ?? 0) + "<sub>active</sub>";
+    // [PROJECT hidden 2026-12-18] $('#metric-projects').innerHTML = (DATA.projects?.length ?? 0) + "<sub>active</sub>";
     $('#metric-members').innerHTML  = (DATA.people?.length ?? 0) + "<sub>people</sub>";
 }
 
