@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "date": "2026-12-18",
+      "text": "ROMA Lab launched <a href=\"pages/venues.html\" target=\"_blank\" rel=\"noopener\"><b>ROMA Rank</b></a>, a reference catalogue of high-impact conferences and journals for students, aligned with the CCF 7th edition."
+    },
+    {
       "date": "2026-12-17",
       "text": "A ROMA Lab paper accepted at <b>ICLR 2027</b>."
     },
