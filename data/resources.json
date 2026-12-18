@@ -63,6 +63,22 @@
       "external": false
     },
     {
+      "title": "Introduction to Artificial Intelligence",
+      "category": "courses",
+      "href": "course-ai-intro.html",
+      "desc": "人工智能通识导论（理工版）— a general-education AI course for first-year science and engineering undergraduates at Southeast University.",
+      "badge": "2026 Fall",
+      "external": false
+    },
+    {
+      "title": "Discrete Mathematics",
+      "category": "courses",
+      "href": "course-discrete-math.html",
+      "desc": "离散数学 (BJSL0040) — a foundational course for first-year computer science undergraduates at Southeast University.",
+      "badge": "2027 Spring",
+      "external": false
+    },
+    {
       "title": "SGIA 2027 @ DASFAA",
       "category": "workshops",
       "href": "https://far03817.github.io/sgia2027/",

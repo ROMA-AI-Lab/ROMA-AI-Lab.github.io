@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"/>
+    <meta content="telephone=no, email=no" name="format-detection">
+    <meta content="dark light" name="color-scheme">
+    <title>Introduction to Artificial Intelligence | ROMA Lab</title>
+    <meta name="description" content="人工智能通识导论（理工版）— a general-education AI course for first-year science and engineering undergraduates at Southeast University.">
+    <link rel="icon" href="../assets/favicon.ico" sizes="any"/>
+    <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml"/>
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png"/>
+    <link rel="manifest" href="../assets/site.webmanifest"/>
+    <link rel="stylesheet" href="../css/styles.css"/>
+    <link rel="stylesheet" href="detail.css"/>
+    <style>
+        .course-zh{font-size:1.05rem;color:var(--muted);font-weight:500;margin:2px 0 0}
+        .info-line{margin:16px 0 0;line-height:1.8;font-size:.92rem}
+        .info-line b{color:var(--muted);font-weight:600}
+        .handouts{margin:8px 0 0;padding:0;list-style:none}
+        .handouts li{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--border);font-size:.92rem}
+        .handouts li:last-child{border-bottom:none}
+        .handouts .name{line-height:1.5}
+        .handouts .name .sub{color:var(--muted);font-size:.8rem}
+        .soon{display:inline-block;font-size:.74rem;color:var(--muted);padding:3px 10px;border:1px dashed var(--border);border-radius:999px;white-space:nowrap}
+        ul.clean{margin:8px 0 0;padding-left:20px;line-height:1.8;color:var(--muted)}
+        ul.clean li{margin:4px 0}
+        ul.clean a{color:var(--brand)}
+        .note{font-size:.82rem;color:var(--muted);margin-top:12px;font-style:italic}
+        .announce{padding:12px 16px;border-left:3px solid var(--brand);background:var(--card);border-radius:0 10px 10px 0;font-size:.9rem;line-height:1.6;color:var(--muted)}
+    </style>
+    <link rel="canonical" href="https://roma-ai-lab.github.io/r/course-ai-intro.html"/>
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="Introduction to Artificial Intelligence | ROMA Lab"/>
+    <meta property="og:description" content="人工智能通识导论（理工版）— a general-education AI course for first-year science and engineering undergraduates at Southeast University."/>
+    <meta property="og:image" content="https://roma-ai-lab.github.io/assets/og-cover.jpg"/>
+    <meta property="og:url" content="https://roma-ai-lab.github.io/r/course-ai-intro.html"/>
+    <meta name="twitter:card" content="summary_large_image"/>
+</head>
+<body data-page="resource-detail">
+<header class="simple">
+    <div class="container bar">
+        <div class="left">
+            <a class="brand" href="../index.html#home" aria-label="ROMA Lab">
+                <svg aria-hidden="true" class="brand-mark" viewBox="0 0 698 172" focusable="false"><g transform="translate(0 0) scale(1.000000000)"><g fill="currentColor" transform="translate(26 24) scale(1.000000000)"><g fill="currentColor" transform="translate(0 0) scale(0.153086420) translate(-215 -224)"><path d="M215 1034V588.933C215.000 391.719 382.693 224.000 582.099 224.000C745.144 224.000 923.209 337.602 923.209 510.965C923.209 573.118 896.361 635.594 847.406 677.730C783.927 732.367 694.347 735.934 617.834 753.532C679.447 691.919 749.947 642.425 749.947 546.701C749.947 452.892 670.069 388.599 576.684 388.599C465.486 388.599 379.599 475.862 379.599 588.933V1034Z"/><path d="M615.834 818.000L716.834 778.000L974.834 1034.000L724.834 1034.000Z"/></g><path d="M57 0C20 0 0 23 0 62C0 101 20 124 57 124C94 124 114 101 114 62C114 23 94 0 57 0ZM57 22C79 22 89 36 89 62C89 88 79 102 57 102C35 102 25 88 25 62C25 36 35 22 57 22Z" fill-rule="evenodd" transform="translate(126 0)"/><path d="M0 124V0H26L65 68L104 0H130V124H106V43L74 98H56L24 43V124Z" fill-rule="evenodd" transform="translate(262 0)"/><path d="M0 124L48 0H77L125 124H99L88 94H36L25 124ZM44 73H80L62 23Z" fill-rule="evenodd" transform="translate(414 0)"/></g><g fill="currentColor" aria-label="LAB"><path d="M97 0V714H187V80H499V0Z" transform="translate(597.0000 148) scale(0.0360000 -0.0360000)"/><path d="M545 0 459 221H176L91 0H0L279 717H360L638 0ZM352 517Q349 525 342.0 546.0Q335 567 328.5 589.5Q322 612 318 624Q311 593 302.0 563.5Q293 534 287 517L206 301H432Z" transform="translate(618.8640 148) scale(0.0360000 -0.0360000)"/><path d="M301 714Q435 714 503.5 674.5Q572 635 572 537Q572 474 537.0 432.5Q502 391 436 379V374Q481 367 517.5 348.0Q554 329 575.0 294.0Q596 259 596 203Q596 106 529.5 53.0Q463 0 348 0H97V714ZM319 410Q411 410 445.0 439.5Q479 469 479 527Q479 586 437.5 611.5Q396 637 305 637H187V410ZM187 335V76H331Q426 76 463 113Q500 150 500 210Q500 266 461.5 300.5Q423 335 324 335Z" transform="translate(644.8680 148) scale(0.0360000 -0.0360000)"/></g></g></svg>
+            </a>
+            <span class="meta">Resources / Courses</span>
+        </div>
+        <div class="right">
+            <button id="theme-toggle" class="btn ghost" aria-label="Toggle theme" title="Toggle light/dark">🌓</button>
+            <a class="btn" href="index.html">All Resources</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <div class="container">
+        <div class="detail-head">
+            <div>
+                <h1>Introduction to Artificial Intelligence <span style="font-size:.55em;color:var(--muted);font-weight:500">BJSL0130</span></h1>
+                <p class="course-zh">人工智能通识导论（理工版）</p>
+                <p class="section-desc">Fall 2026 · Southeast University</p>
+                <div class="tags">
+                    <span>General Education</span>
+                    <span>1 Credit · 16 Hours</span>
+                    <span>Required</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="prose">
+            <div class="info-line">
+                <b>Course code:</b> BJSL0130<br>
+                <b>Instructor:</b> Prof. Xiangguo Sun <span style="color:var(--muted)">(office hour: Wed 3:30–4:30 PM)</span><br>
+                <b>Teaching assistant:</b> Hengyu Ren<br>
+                <b>Lecture time:</b> Monday 14:00–15:35 (periods 6–7)<br>
+                <b>Venue:</b> Zhongshan Hall, Room 413, Sipailou Campus<br>
+                <b>Audience:</b> First-year undergraduates (Science &amp; Engineering)<br>
+                <b>Prerequisites:</b> None<br>
+                <b>Schedule:</b> 12 lecture hours + 4 seminar hours<br>
+                <b>Follow-on courses:</b> Machine Learning · Deep Learning · Pattern Recognition
+            </div>
+
+            <h2>Introduction</h2>
+            <p>Artificial Intelligence is one of the most transformative technologies of our time, touching nearly every aspect of daily life. This general-education course offers a broad, accessible introduction to the field — no prior background in programming or mathematics is required. It traces the history of AI, introduces its major schools of thought (symbolicism, connectionism, and behaviorism), and explains how these ideas power the applications students encounter every day.</p>
+            <p>Rather than training students to write algorithms, the course aims to build a <b>mental map of AI</b>: what it is, how it evolved, what it can and cannot do, and how to judge new developments critically. It also highlights China's research and strategic contributions, encouraging students to connect their own growth with national needs.</p>
+
+            <h2>Announcements</h2>
+            <p><b>Frontier Technology Lectures</b> — Dec 13 (afternoon), Lecture Hall, Sipailou Campus.</p>
+            <ul class="clean">
+                <li><b>Talk 1</b> — Haoshuai Hao (Autonomous Driving &amp; Embodied Intelligence Algorithm Expert, Xiaomi Auto), <i>Cross-domain Embodied Foundation Model MiMo-Embodied</i>, 14:00–15:30.</li>
+                <li><b>Talk 2</b> — Ziyue Gao (Education Solutions Lead, Unitree Robotics), <i>Humanoid Robot Technology and Iteration</i>, 15:40–17:10.</li>
+            </ul>
+            <div class="announce" style="margin-top:16px"><b>Final "AI+" creative report</b> — submission deadline: <b>January 4, 2027</b>. Students form their own teams of <b>4 members or fewer</b>.</div>
+
+            <h2>Grading</h2>
+            <ul class="clean">
+                <li><b>Coursework: 60%</b> — attendance and completion of coursework assignments.</li>
+                <li><b>"AI+" creative project: 40%</b> — a team-based project; each member's score reflects their individual contribution.</li>
+            </ul>
+
+            <h2>Reference and handouts</h2>
+            <p>Reference books for extra reading:</p>
+            <ul class="clean">
+                <li>吴飞、潘云鹤 编著，《人工智能引论》，高等教育出版社，2024.</li>
+                <li>周志华 主编，《机器学习》，清华大学出版社，2016.</li>
+                <li>何友 主编，《人工智能导论》，清华大学出版社，2026.</li>
+                <li>魏秀参 主编，《解析深度学习》（第 2 版），电子工业出版社，2025.</li>
+                <li>吴建鑫 主编，《模式识别》，机械工业出版社，2020.</li>
+            </ul>
+
+            <p style="margin-top:20px">Lecture handouts (PDF links to be added):</p>
+            <ul class="handouts">
+                <li><span class="name">Handout 1 — Introduction to Artificial Intelligence<span class="sub">人工智能导论概述</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Handout 2 — Symbolicism: concepts and knowledge representation<span class="sub">符号主义：基本概念与知识表示</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Handout 3 — Symbolicism: reasoning, search and knowledge graphs<span class="sub">符号主义：推理、搜索与知识图谱</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Handout 4 — Connectionism: machine learning and deep learning<span class="sub">连接主义：机器学习与深度学习</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Handout 5 — Connectionism: feedforward and backpropagation<span class="sub">连接主义：前馈计算与反向传播</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Handout 6 — Behaviorism: cybernetics and reinforcement learning<span class="sub">行为主义：控制论与强化学习</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Handout 7 — Behaviorism: embodied intelligence<span class="sub">行为主义：具身智能</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Handout 8 — Frontiers: new learning paradigms<span class="sub">前沿发展：新型学习范式</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Handout 9 — Frontiers: AlphaGo and the rise of large models<span class="sub">前沿发展：AlphaGo 与大模型崛起</span></span><span class="soon">PDF coming soon</span></li>
+            </ul>
+            <p class="note">Course schedule: 1. History of AI (1h) · 2. Symbolicism (3h) · 3. Connectionism (3h) · 4. Behaviorism (3h) · 5. Frontiers (2h) · 6. AI in industry (4h seminar) · 7. "AI+" creative project.</p>
+
+            <h2>Homework</h2>
+            <ul class="handouts">
+                <li><span class="name">Homework 1 — Symbolic AI: reasoning, search and applications<span class="sub">课程作业 1（20 分）</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Homework 2 — Connectionism: machine learning and neural networks<span class="sub">课程作业 2（20 分）</span></span><span class="soon">PDF coming soon</span></li>
+                <li><span class="name">Homework 3 — Behaviorism: reinforcement learning and embodied intelligence<span class="sub">课程作业 3（20 分）</span></span><span class="soon">PDF coming soon</span></li>
+            </ul>
+
+            <h2>Project</h2>
+            <p>A team-based, cross-disciplinary "AI+" creative work. Students form their own teams of 4 or fewer; each member is graded by individual contribution (40% of the final grade). <b>Submission deadline: January 4, 2027.</b></p>
+        </div>
+
+        <div class="back"><a class="btn ghost" href="index.html">← Back to Resources</a></div>
+    </div>
+</main>
+
+<footer role="contentinfo">
+    <div class="container foot">
+        <div class="foot-left">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 1000 1000" focusable="false"><g fill="currentColor" transform="translate(147.24 124) scale(0.928395062) translate(-215 -224)"><path d="M215 1034V588.933C215.000 391.719 382.693 224.000 582.099 224.000C745.144 224.000 923.209 337.602 923.209 510.965C923.209 573.118 896.361 635.594 847.406 677.730C783.927 732.367 694.347 735.934 617.834 753.532C679.447 691.919 749.947 642.425 749.947 546.701C749.947 452.892 670.069 388.599 576.684 388.599C465.486 388.599 379.599 475.862 379.599 588.933V1034Z"/><path d="M617.834 798.000L707.834 762.000L974.834 1034.000L724.834 1034.000Z"/></g></svg>
+            <small>
+                <span class="foot-copy">© <span id="year"></span> ROMA Lab. All rights reserved.</span>
+                <span class="foot-filing"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">备案号：粤ICP备2025495736号</a></span>
+                <span class="foot-filing"><img src="/assets/beian.png" height="40" width="36" alt="ICP 备案标识"/><a href="https://beian.mps.gov.cn/#/query/webSearch?code=44030002008688" rel="noreferrer" target="_blank">粤公网安备44030002008688号</a></span>
+            </small>
+        </div>
+    </div>
+    <button aria-label="Back to top" class="btn ghost hidden cta" id="to-top" title="Back to top">↑</button>
+</footer>
+
+<script src="footer.js"></script>
+</body>
+</html>
