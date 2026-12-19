@@ -1,0 +1,10 @@
+{
+  "ICLR": {
+    "from2026": "CCF A",
+    "pre2026": ""
+  },
+  "IJCAI": {
+    "from2026": "CCF B",
+    "pre2026": "CCF A"
+  }
+}

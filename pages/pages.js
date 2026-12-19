@@ -3,11 +3,21 @@
 
 /* ROMA Rank tiers for publications（由 roma.db 渲染，勿手改） */
 let ROMA_TIERS = {};
+let CCF_BY_YEAR = {};
 async function loadRomaTiers(prefix='../'){
     try{
         const r = await fetch(prefix + 'data/venue-tiers.json', {cache:'no-store'});
         if (r.ok) ROMA_TIERS = await r.json();
     }catch{}
+    try{
+        const r = await fetch(prefix + 'data/ccf-by-year.json', {cache:'no-store'});
+        if (r.ok) CCF_BY_YEAR = await r.json();
+    }catch{}
+}
+function ccfForYear(venue, year, fallback){
+    const o = CCF_BY_YEAR[String(venue||'').trim()];
+    if (!o) return fallback || '';
+    return (Number(year) >= 2026 ? o.from2026 : o.pre2026) || '';
 }
 
 // 获取 ?slug=xxx
@@ -334,7 +344,7 @@ function mapBibToPub(typeRaw, key, f){
         image: f.image || '',
         abstract: f.abstract || '',
         featured,
-        ccf: f.ccf || f['ccf-rank'] || f.rank || '',
+        ccf: ccfForYear(venue, year, f.ccf || f['ccf-rank'] || f.rank || ''),
         roma: ROMA_TIERS[venue] || '',
         note:f.note || '',
         bibtex: rebuildBibtex(typeRaw, key, f)
