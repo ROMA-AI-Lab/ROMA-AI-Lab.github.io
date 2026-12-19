@@ -47,6 +47,41 @@
             background: var(--panel-2)
         }
 
+        header.row {
+            display: grid;
+            grid-template-columns:1fr auto;
+            gap: 8px;
+            align-items: start
+        }
+        header.row > .row:first-child {
+            min-width: 0
+        }
+        header.row .right {
+            justify-self: end
+        }
+
+        @media (max-width: 600px) {
+            .wrap {
+                padding: 12px
+            }
+            header.row .pill {
+                padding: 5px 8px;
+                font-size: 12px
+            }
+            header.row #themeBtn {
+                padding: 7px 9px;
+                font-size: 12px;
+                white-space: nowrap
+            }
+            .hero .row input.btn {
+                min-width: 0;
+                width: 100%
+            }
+            .hero .row .btn {
+                flex: 1 1 auto
+            }
+        }
+
         .progress {
             height: 10px;
             background: color-mix(in oklab, var(--panel-2) 70%, transparent);

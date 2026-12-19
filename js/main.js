@@ -127,7 +127,8 @@ function applySavedTheme(){
 }
 function wireThemeToggle(){
     const btn = document.getElementById('theme-toggle');
-    if (!btn) return;
+    if (!btn || btn.dataset.themeWired) return;
+    btn.dataset.themeWired = '1';
     btn.addEventListener('click', ()=>{
         const toLight = !document.body.classList.contains('light');
         document.body.classList.toggle('light', toLight);
@@ -1556,6 +1557,7 @@ async function init(){
 
 
 
+document.addEventListener('DOMContentLoaded', ()=>{ applySavedTheme(); wireThemeToggle(); });
 document.addEventListener('DOMContentLoaded', init);
 
 
