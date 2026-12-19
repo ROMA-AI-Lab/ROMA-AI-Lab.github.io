@@ -31,9 +31,19 @@
         .rank-wrap ul{padding-left:22px;margin:8px 0}
         .rank-wrap .footer{margin-top:28px;padding-top:14px;border-top:1px solid var(--border);font-size:.82rem;color:var(--muted);text-align:center}
         @media(max-width:640px){
-          .rank-wrap{padding:18px 14px;overflow:hidden}
-          .table-scroll{margin:10px -14px 16px;border-radius:0;border-left:0;border-right:0}
-          .table-scroll table{min-width:600px}
+          .rank-wrap{padding:18px 14px}
+          .rank-wrap h1{font-size:1.4rem}
+          .rank-wrap h2{font-size:1.1rem}
+          .table-scroll{overflow:visible;margin:10px 0 16px;border:0;border-radius:0}
+          .table-scroll table{min-width:0;width:100%;table-layout:auto;display:block;border:0;font-size:.88rem}
+          .table-scroll tbody{display:block}
+          .table-scroll tr{display:block;border:1px solid var(--border);border-radius:10px;margin:0 0 10px;padding:4px 12px;background:var(--panel)}
+          .table-scroll tr:first-child{display:none}
+          .table-scroll th{display:none}
+          .table-scroll td{display:flex;gap:10px;align-items:baseline;border:0;border-bottom:1px dashed var(--border);padding:7px 0;word-break:normal;overflow-wrap:anywhere}
+          .table-scroll td:last-child{border-bottom:0}
+          .table-scroll td::before{content:attr(data-label);flex:0 0 66px;color:var(--muted);font-size:.76rem;font-weight:600}
+          .table-scroll td.ccf{white-space:normal;text-align:left}
         }
     </style>
     <link rel="canonical" href="https://roma-ai-lab.github.io/pages/venues.html"/>
@@ -77,51 +87,51 @@
 <h3>期刊</h3>
 <div class="table-scroll"><table>
   <tr><th style="width:12%">简称</th><th>全称</th><th style="width:12%" class="ccf">CCF等级</th><th style="width:24%">来源</th></tr>
-  <tr><td>—</td><td>Nature 子刊（Machine Intelligence 机器智能／Computational Science 计算科学／Human Behaviour 人类行为／Communications 综合／Methods 方法／Medicine 医学／Biomedical Engineering 生物医学工程／Biotechnology 生物技术）</td><td class="ccf">—</td><td>学院·综合类</td></tr>
-  <tr><td>—</td><td>Science 子刊（Advances／Robotics／Translational Medicine 转化医学／Signaling／Immunology）</td><td class="ccf">—</td><td>学院·综合类</td></tr>
-  <tr><td>JACM</td><td>Journal of the ACM</td><td class="ccf">A</td><td>学院·综合类</td></tr>
-  <tr><td>PIEEE</td><td>Proceedings of the IEEE</td><td class="ccf">A</td><td>学院·综合类</td></tr>
-  <tr><td>NSR</td><td>National Science Review</td><td class="ccf">未收录</td><td>学院·综合类</td></tr>
-  <tr><td>AI（常写作 AIJ）</td><td>Artificial Intelligence</td><td class="ccf">A</td><td>学院·共识类</td></tr>
-  <tr><td>TPAMI</td><td>IEEE Trans. on Pattern Analysis and Machine Intelligence</td><td class="ccf">A</td><td>学院·共识类</td></tr>
-  <tr><td>TKDE</td><td>IEEE Trans. on Knowledge and Data Engineering</td><td class="ccf">A</td><td>学院·共识类</td></tr>
-  <tr><td>TODS</td><td>ACM Trans. on Database Systems</td><td class="ccf">A</td><td>学院·共识类</td></tr>
-  <tr><td>TON</td><td>IEEE Trans. on Networking</td><td class="ccf">A</td><td>学院·共识类</td></tr>
-  <tr><td>TOIS</td><td>ACM Trans. on Information Systems</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>VLDBJ</td><td>The VLDB Journal</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>JMLR</td><td>Journal of Machine Learning Research</td><td class="ccf">A</td><td>CCF-A</td></tr>
+  <tr><td data-label="简称">—</td><td data-label="全称">Nature 子刊（Machine Intelligence 机器智能／Computational Science 计算科学／Human Behaviour 人类行为／Communications 综合／Methods 方法／Medicine 医学／Biomedical Engineering 生物医学工程／Biotechnology 生物技术）</td><td class="ccf" data-label="CCF等级">—</td><td data-label="来源">学院·综合类</td></tr>
+  <tr><td data-label="简称">—</td><td data-label="全称">Science 子刊（Advances／Robotics／Translational Medicine 转化医学／Signaling／Immunology）</td><td class="ccf" data-label="CCF等级">—</td><td data-label="来源">学院·综合类</td></tr>
+  <tr><td data-label="简称">JACM</td><td data-label="全称">Journal of the ACM</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·综合类</td></tr>
+  <tr><td data-label="简称">PIEEE</td><td data-label="全称">Proceedings of the IEEE</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·综合类</td></tr>
+  <tr><td data-label="简称">NSR</td><td data-label="全称">National Science Review</td><td class="ccf" data-label="CCF等级">未收录</td><td data-label="来源">学院·综合类</td></tr>
+  <tr><td data-label="简称">AI（常写作 AIJ）</td><td data-label="全称">Artificial Intelligence</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·共识类</td></tr>
+  <tr><td data-label="简称">TPAMI</td><td data-label="全称">IEEE Trans. on Pattern Analysis and Machine Intelligence</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·共识类</td></tr>
+  <tr><td data-label="简称">TKDE</td><td data-label="全称">IEEE Trans. on Knowledge and Data Engineering</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·共识类</td></tr>
+  <tr><td data-label="简称">TODS</td><td data-label="全称">ACM Trans. on Database Systems</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·共识类</td></tr>
+  <tr><td data-label="简称">TON</td><td data-label="全称">IEEE Trans. on Networking</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·共识类</td></tr>
+  <tr><td data-label="简称">TOIS</td><td data-label="全称">ACM Trans. on Information Systems</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">VLDBJ</td><td data-label="全称">The VLDB Journal</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">JMLR</td><td data-label="全称">Journal of Machine Learning Research</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
 </table></div>
 
 <h3>会议</h3>
 <div class="table-scroll"><table>
   <tr><th style="width:18%">简称</th><th>全称</th><th style="width:12%" class="ccf">CCF等级</th><th style="width:22%">来源</th></tr>
-  <tr><td>SIGMOD</td><td>ACM SIGMOD Conference</td><td class="ccf">A</td><td>学院·共识类</td></tr>
-  <tr><td>KDD</td><td>ACM SIGKDD Conf. on Knowledge Discovery and Data Mining</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>VLDB</td><td>International Conference on Very Large Data Bases</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>ICDE</td><td>IEEE International Conference on Data Engineering</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>SIGIR</td><td>ACM SIGIR Conference</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>WWW</td><td>The Web Conference</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>NeurIPS</td><td>Conf. on Neural Information Processing Systems</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>ICML</td><td>International Conference on Machine Learning</td><td class="ccf">A</td><td>CCF-A</td></tr>
-  <tr><td>ICLR</td><td>International Conference on Learning Representations</td><td class="ccf">A</td><td>学院·领域类</td></tr>
-  <tr><td>ACL</td><td>Annual Meeting of the Association for Computational Linguistics</td><td class="ccf">A</td><td>CCF-A</td></tr>
+  <tr><td data-label="简称">SIGMOD</td><td data-label="全称">ACM SIGMOD Conference</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·共识类</td></tr>
+  <tr><td data-label="简称">KDD</td><td data-label="全称">ACM SIGKDD Conf. on Knowledge Discovery and Data Mining</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">VLDB</td><td data-label="全称">International Conference on Very Large Data Bases</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">ICDE</td><td data-label="全称">IEEE International Conference on Data Engineering</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">SIGIR</td><td data-label="全称">ACM SIGIR Conference</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">WWW</td><td data-label="全称">The Web Conference</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">NeurIPS</td><td data-label="全称">Conf. on Neural Information Processing Systems</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">ICML</td><td data-label="全称">International Conference on Machine Learning</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
+  <tr><td data-label="简称">ICLR</td><td data-label="全称">International Conference on Learning Representations</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">学院·领域类</td></tr>
+  <tr><td data-label="简称">ACL</td><td data-label="全称">Annual Meeting of the Association for Computational Linguistics</td><td class="ccf" data-label="CCF等级">A</td><td data-label="来源">CCF-A</td></tr>
 </table></div>
 
 <h2>二、T2 · 重点推荐层</h2>
 <p class="note">这一批在各自方向的学术共同体里声誉很高，与数据挖掘、图学习、AI、NLP 主线密切相关。</p>
 <div class="table-scroll"><table>
   <tr><th style="width:12%">简称</th><th>全称</th><th style="width:12%" class="ccf">CCF等级</th><th>说明</th></tr>
-  <tr><td>AAAI</td><td>AAAI Conference on Artificial Intelligence</td><td class="ccf">A</td><td>AI 旗舰会议</td></tr>
-  <tr><td>IJCAI</td><td>International Joint Conference on Artificial Intelligence</td><td class="ccf">B</td><td>AI 共同体公认顶会，不因 CCF 列 B 而降低分量</td></tr>
-  <tr><td>EMNLP</td><td>Conf. on Empirical Methods in Natural Language Processing</td><td class="ccf">B</td><td>NLP 旗舰之一，主会论文分量足</td></tr>
-  <tr><td>WSDM</td><td>ACM Int. Conf. on Web Search and Data Mining</td><td class="ccf">B</td><td>数据挖掘／Web 核心会议</td></tr>
-  <tr><td>ICDM</td><td>IEEE International Conference on Data Mining</td><td class="ccf">B</td><td>数据挖掘老牌旗舰</td></tr>
-  <tr><td>COLT</td><td>Annual Conf. on Computational Learning Theory</td><td class="ccf">B</td><td>学习理论顶会</td></tr>
-  <tr><td>COLM</td><td>Conference on Language Modeling</td><td class="ccf">未收录</td><td>大模型时代新兴旗舰，社区声誉上升快；未进 CCF，对外说明性质即可</td></tr>
-  <tr><td>TMLR</td><td>Transactions on Machine Learning Research</td><td class="ccf">未收录</td><td>JMLR 官方姊妹刊，OpenReview 双盲＋滚动出版，ML 社区认可度高</td></tr>
-  <tr><td>TNNLS</td><td>IEEE Trans. on Neural Networks and Learning Systems</td><td class="ccf">B</td><td>神经网络领域旗舰期刊</td></tr>
-  <tr><td>TII</td><td>IEEE Trans. on Industrial Informatics</td><td class="ccf">C</td><td>产业落地类工作可考虑</td></tr>
-  <tr><td>TCSS</td><td>IEEE Trans. on Computational Social Systems</td><td class="ccf">C</td><td>社会计算方向主阵地；CCF 交叉／综合／新兴类 C 类</td></tr>
+  <tr><td data-label="简称">AAAI</td><td data-label="全称">AAAI Conference on Artificial Intelligence</td><td class="ccf" data-label="CCF等级">A</td><td data-label="说明">AI 旗舰会议</td></tr>
+  <tr><td data-label="简称">IJCAI</td><td data-label="全称">International Joint Conference on Artificial Intelligence</td><td class="ccf" data-label="CCF等级">B</td><td data-label="说明">AI 共同体公认顶会，不因 CCF 列 B 而降低分量</td></tr>
+  <tr><td data-label="简称">EMNLP</td><td data-label="全称">Conf. on Empirical Methods in Natural Language Processing</td><td class="ccf" data-label="CCF等级">B</td><td data-label="说明">NLP 旗舰之一，主会论文分量足</td></tr>
+  <tr><td data-label="简称">WSDM</td><td data-label="全称">ACM Int. Conf. on Web Search and Data Mining</td><td class="ccf" data-label="CCF等级">B</td><td data-label="说明">数据挖掘／Web 核心会议</td></tr>
+  <tr><td data-label="简称">ICDM</td><td data-label="全称">IEEE International Conference on Data Mining</td><td class="ccf" data-label="CCF等级">B</td><td data-label="说明">数据挖掘老牌旗舰</td></tr>
+  <tr><td data-label="简称">COLT</td><td data-label="全称">Annual Conf. on Computational Learning Theory</td><td class="ccf" data-label="CCF等级">B</td><td data-label="说明">学习理论顶会</td></tr>
+  <tr><td data-label="简称">COLM</td><td data-label="全称">Conference on Language Modeling</td><td class="ccf" data-label="CCF等级">未收录</td><td data-label="说明">大模型时代新兴旗舰，社区声誉上升快；未进 CCF，对外说明性质即可</td></tr>
+  <tr><td data-label="简称">TMLR</td><td data-label="全称">Transactions on Machine Learning Research</td><td class="ccf" data-label="CCF等级">未收录</td><td data-label="说明">JMLR 官方姊妹刊，OpenReview 双盲＋滚动出版，ML 社区认可度高</td></tr>
+  <tr><td data-label="简称">TNNLS</td><td data-label="全称">IEEE Trans. on Neural Networks and Learning Systems</td><td class="ccf" data-label="CCF等级">B</td><td data-label="说明">神经网络领域旗舰期刊</td></tr>
+  <tr><td data-label="简称">TII</td><td data-label="全称">IEEE Trans. on Industrial Informatics</td><td class="ccf" data-label="CCF等级">C</td><td data-label="说明">产业落地类工作可考虑</td></tr>
+  <tr><td data-label="简称">TCSS</td><td data-label="全称">IEEE Trans. on Computational Social Systems</td><td class="ccf" data-label="CCF等级">C</td><td data-label="说明">社会计算方向主阵地；CCF 交叉／综合／新兴类 C 类</td></tr>
 </table></div>
 
 <h2>三、T3 · 跨领域备查</h2>
@@ -131,12 +141,12 @@
 <p class="note">生物医疗是 ROMA Lab 未来战略研究方向之一；与主线交叉时优先留意 MICCAI 与 TMI。</p>
 <div class="table-scroll"><table>
   <tr><th style="width:13%">简称</th><th style="width:28%">全称</th><th style="width:9%" class="ccf">CCF等级</th><th style="width:27%">分类</th><th>说明</th></tr>
-  <tr><td>MICCAI</td><td>Int. Conf. on Medical Image Computing and Computer-Assisted Intervention</td><td class="ccf">B</td><td>吴健雄学院手册·各学科顶会（计算机学院＋生物科学与医学工程学院双列）</td><td>医学影像计算与计算机辅助干预旗舰会议，方向契合度最高；CCF-B 但学校按顶会认定</td></tr>
-  <tr><td>TMI</td><td>IEEE Trans. on Medical Imaging</td><td class="ccf">B</td><td>学院博士招录方案附2 单列（10 分/篇，与 CCF-A 同档）</td><td>医学影像旗舰期刊；学院招生计分中明确抬到 A 档</td></tr>
-  <tr><td>TCBB</td><td>IEEE/ACM Trans. on Computational Biology and Bioinformatics</td><td class="ccf">B</td><td>未见学校名单单列</td><td>计算生物学与生物信息学</td></tr>
-  <tr><td>Bioinformatics</td><td>Bioinformatics</td><td class="ccf">A</td><td>未见学校名单单列</td><td>生物信息学旗舰期刊；第七版由 B 晋级 A（与 TMM 同期升级），已按最新版更正</td></tr>
-  <tr><td>MedIA</td><td>Medical Image Analysis</td><td class="ccf">C</td><td>学院《学科高水平期刊/会议目录》·领域类</td><td>医学影像分析，与 MICCAI 生态紧密</td></tr>
-  <tr><td>JBHI</td><td>IEEE Journal of Biomedical and Health Informatics</td><td class="ccf">C</td><td>学院《学科高水平期刊/会议目录》·领域类</td><td>生物医学与健康信息学</td></tr>
+  <tr><td data-label="简称">MICCAI</td><td data-label="全称">Int. Conf. on Medical Image Computing and Computer-Assisted Intervention</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">吴健雄学院手册·各学科顶会（计算机学院＋生物科学与医学工程学院双列）</td><td data-label="说明">医学影像计算与计算机辅助干预旗舰会议，方向契合度最高；CCF-B 但学校按顶会认定</td></tr>
+  <tr><td data-label="简称">TMI</td><td data-label="全称">IEEE Trans. on Medical Imaging</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">学院博士招录方案附2 单列（10 分/篇，与 CCF-A 同档）</td><td data-label="说明">医学影像旗舰期刊；学院招生计分中明确抬到 A 档</td></tr>
+  <tr><td data-label="简称">TCBB</td><td data-label="全称">IEEE/ACM Trans. on Computational Biology and Bioinformatics</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">未见学校名单单列</td><td data-label="说明">计算生物学与生物信息学</td></tr>
+  <tr><td data-label="简称">Bioinformatics</td><td data-label="全称">Bioinformatics</td><td class="ccf" data-label="CCF等级">A</td><td data-label="分类">未见学校名单单列</td><td data-label="说明">生物信息学旗舰期刊；第七版由 B 晋级 A（与 TMM 同期升级），已按最新版更正</td></tr>
+  <tr><td data-label="简称">MedIA</td><td data-label="全称">Medical Image Analysis</td><td class="ccf" data-label="CCF等级">C</td><td data-label="分类">学院《学科高水平期刊/会议目录》·领域类</td><td data-label="说明">医学影像分析，与 MICCAI 生态紧密</td></tr>
+  <tr><td data-label="简称">JBHI</td><td data-label="全称">IEEE Journal of Biomedical and Health Informatics</td><td class="ccf" data-label="CCF等级">C</td><td data-label="分类">学院《学科高水平期刊/会议目录》·领域类</td><td data-label="说明">生物医学与健康信息学</td></tr>
 </table></div>
 
 <p><strong>体系结构</strong>：期刊：TOCS、TOS、TCAD、TC、TPDS、TACO；会议：PPoPP、FAST、DAC、HPCA、MICRO、SC、ASPLOS、ISCA、ACM SIGOPS ATC、EuroSys、HPDC。</p>
@@ -152,14 +162,14 @@
 
 <div class="table-scroll"><table>
   <tr><th style="width:26%">简称</th><th>全称</th><th style="width:20%" class="ccf">CCF等级</th><th style="width:14%">分类</th></tr>
-  <tr><td>CIKM</td><td>ACM International Conference on Information and Knowledge Management</td><td class="ccf">B</td><td>信息检索／数据挖掘</td></tr>
-  <tr><td>中国科学：信息科学（中文版）</td><td>—</td><td class="ccf">英文版 SCIS 为 A；中文版未单列</td><td>领域类</td></tr>
-  <tr><td>AAMAS</td><td>Int. Joint Conf. on Autonomous Agents and Multi-agent Systems</td><td class="ccf">B</td><td>领域类</td></tr>
-  <tr><td>MobiSys</td><td>ACM Int. Conf. on Mobile Systems, Applications, and Services</td><td class="ccf">B</td><td>领域类</td></tr>
-  <tr><td>SenSys</td><td>ACM Conf. on Embedded Networked Sensor Systems</td><td class="ccf">B</td><td>领域类</td></tr>
-  <tr><td>TKDD</td><td>ACM Trans. on Knowledge Discovery from Data</td><td class="ccf">B</td><td>领域类</td></tr>
-  <tr><td>RecSys</td><td>ACM Conference on Recommender Systems</td><td class="ccf">B</td><td>推荐系统方向</td></tr>
-  <tr><td>BDMA</td><td>Big Data Mining and Analytics</td><td class="ccf">高质量T1</td><td>数据挖掘期刊</td></tr>
+  <tr><td data-label="简称">CIKM</td><td data-label="全称">ACM International Conference on Information and Knowledge Management</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">信息检索／数据挖掘</td></tr>
+  <tr><td data-label="简称">中国科学：信息科学（中文版）</td><td data-label="全称">—</td><td class="ccf" data-label="CCF等级">未收录</td><td data-label="分类">领域类</td></tr>
+  <tr><td data-label="简称">AAMAS</td><td data-label="全称">Int. Joint Conf. on Autonomous Agents and Multi-agent Systems</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">领域类</td></tr>
+  <tr><td data-label="简称">MobiSys</td><td data-label="全称">ACM Int. Conf. on Mobile Systems, Applications, and Services</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">领域类</td></tr>
+  <tr><td data-label="简称">SenSys</td><td data-label="全称">ACM Conf. on Embedded Networked Sensor Systems</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">领域类</td></tr>
+  <tr><td data-label="简称">TKDD</td><td data-label="全称">ACM Trans. on Knowledge Discovery from Data</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">领域类</td></tr>
+  <tr><td data-label="简称">RecSys</td><td data-label="全称">ACM Conference on Recommender Systems</td><td class="ccf" data-label="CCF等级">B</td><td data-label="分类">推荐系统方向</td></tr>
+  <tr><td data-label="简称">BDMA</td><td data-label="全称">Big Data Mining and Analytics</td><td class="ccf" data-label="CCF等级">高质量T1</td><td data-label="分类">数据挖掘期刊</td></tr>
 </table></div>
 
 <p class="note">分类依据：①《计算机科学与工程学院、软件学院、人工智能学院学科建设发展指标体系方案》（2025-11-12）B.1.1–B.1.3；②《东南大学吴健雄学院学术导师手册（2026 版）》附录一「各学科顶会名单」；③《计算机科学与工程学院、软件学院、人工智能学院全日制博士研究生招录工作方案（2026 年度）》附2；④ ROMA Lab 的研究布局；⑤ 学术共同体的普遍共识。</p>
