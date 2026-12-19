@@ -1,0 +1,20 @@
+{
+  "ACM TOIS": "T1",
+  "CIKM": "T2",
+  "EMNLP": "T2",
+  "ICLR": "T1",
+  "ICML": "T1",
+  "IEEE TCSS": "T2",
+  "IEEE TII": "T2",
+  "IEEE TKDE": "T1",
+  "IEEE TNNLS": "T2",
+  "IJCAI": "T2",
+  "KDD": "T1",
+  "NeurIPS": "T1",
+  "PVLDB": "T1",
+  "RecSys": "T4",
+  "SIGIR": "T1",
+  "TMLR": "T2",
+  "TheWebConf": "T1",
+  "WSDM": "T2"
+}

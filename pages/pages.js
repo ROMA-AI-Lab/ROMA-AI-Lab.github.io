@@ -1,6 +1,15 @@
 /* ROMA Lab — standalone pages shared script (no deps) */
 /* ============ Common utilities (once) ============ */
 
+/* ROMA Rank tiers for publications（由 roma.db 渲染，勿手改） */
+let ROMA_TIERS = {};
+async function loadRomaTiers(prefix='../'){
+    try{
+        const r = await fetch(prefix + 'data/venue-tiers.json', {cache:'no-store'});
+        if (r.ok) ROMA_TIERS = await r.json();
+    }catch{}
+}
+
 // 获取 ?slug=xxx
 function getQueryParam(name){
     const u = new URL(location.href);
@@ -107,6 +116,7 @@ async function loadAll(){
 /* ============ BibTeX priority loader (publications) ============ */
 
 async function loadPublicationsUnified(){
+    await loadRomaTiers('../');
     // 允许 settings.json 指定路径
     let settings = {};
     try{
@@ -324,7 +334,8 @@ function mapBibToPub(typeRaw, key, f){
         image: f.image || '',
         abstract: f.abstract || '',
         featured,
-        ccf: f.ccf || f['ccf-rank'] || f.rank || '',   // ← 新增这一行
+        ccf: f.ccf || f['ccf-rank'] || f.rank || '',
+        roma: ROMA_TIERS[venue] || '',
         note:f.note || '',
         bibtex: rebuildBibtex(typeRaw, key, f)
     };
@@ -854,6 +865,7 @@ function pubHTML(p, idx){
         : (typeof p.authors === 'string' ? p.authors : '');
     const yearTag = p.year ? `<span class="tag">${p.year}</span>` : '';
     const ccf = p.ccf ? `· <span class="tag">${p.ccf}</span>` : '';
+    const roma = p.roma ? `· <span class="tag">ROMA ${p.roma}</span>` : '';
     const note = p.note ? `· <span class="tag">${p.note}</span>` : '';
     const abstract = p.abstract ? `<p class="pub-abstract">${p.abstract}</p>` : '';
 
@@ -866,7 +878,7 @@ function pubHTML(p, idx){
     <div class="pub-mid">
       <div class="title">${p.title}</div>
       <div class="authors">${authorsText}</div>
-      <div class="venue">${p.venue||''} · <span class="tag">${p.type||''}</span> · ${yearTag}${ccf}${note}</div>
+      <div class="venue">${p.venue||''} · ${yearTag}${ccf}${roma}${note}</div>
       ${abstract}
       <pre class="bibtex" id="bib-${idx}" aria-hidden="true">${p.bibtex || ''}</pre>
     </div>

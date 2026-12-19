@@ -22,6 +22,7 @@ Live at: https://roma-ai-lab.site and https://roma-ai-lab.github.io
 | `data/publications.bib` | Publications (BibTeX) |
 | `data/gallery*.json`, `data/videos.json`, `data/reputation.json` | Media, videos, peer quotes |
 | `data/settings.json` | Manual link (`manual_url` → `/manual/`, `manual_url_notion` → live Notion draft), news visibility, cutoff |
+| `data/venue-tiers.json` | **Generated from `roma.db`** (`roma_db.py venue render`): publication venue → `ROMA T1/T2/T3/T4`; do not hand-edit |
 | `manual/` | Lab Manual: `index.html` portal (generated, do not hand-edit), `versions.json` registry, `<version>/` per archived edition |
 | `index.html`, `pages/*.html`, `css/styles.css`, `js/main.js`, `pages/pages.js` | Layout, styles, rendering |
 | `pages/venues.html`（`VENUES_CONTENT_START` ↔ `VENUES_CONTENT_END` 之间） | **ROMA Rank：DB 渲染视图，禁止手改内容**。权威在 `Claw/data/roma.db` 的 `venues`/`venue_meta`，改内容走 `roma_db.py venue set ... --publish`（默认不 push）；`venue render --target site` 只重渲染，脚本自动备份 |
