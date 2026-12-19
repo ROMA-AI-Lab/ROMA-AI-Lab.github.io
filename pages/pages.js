@@ -875,7 +875,7 @@ function pubHTML(p, idx){
         : (typeof p.authors === 'string' ? p.authors : '');
     const yearTag = p.year ? `<span class="tag">${p.year}</span>` : '';
     const ccf = p.ccf ? `· <span class="tag">${p.ccf}</span>` : '';
-    const roma = p.roma ? `· <span class="tag">ROMA ${p.roma}</span>` : '';
+    const roma = p.roma ? `· <a class="tag tag-link" href="venues.html" target="_blank" rel="noopener" title="ROMA Rank">ROMA ${p.roma}</a>` : '';
     const note = p.note ? `· <span class="tag">${p.note}</span>` : '';
     const abstract = p.abstract ? `<p class="pub-abstract">${p.abstract}</p>` : '';
 

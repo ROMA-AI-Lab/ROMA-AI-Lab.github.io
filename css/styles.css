@@ -961,6 +961,16 @@ footer .foot-left small img {
     background: var(--panel)
 }
 
+.tag-link {
+    text-decoration: none;
+    cursor: pointer
+}
+.tag-link:hover {
+    color: var(--text);
+    border-color: color-mix(in oklab, var(--accent) 45%, var(--border));
+    background: var(--panel-2)
+}
+
 .pub-actions a[href=""] {
     opacity: .5;
     pointer-events: none;
