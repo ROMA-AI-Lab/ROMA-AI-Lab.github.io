@@ -57,7 +57,21 @@
             min-width: 0
         }
         header.row .right {
-            justify-self: end
+            justify-self: end;
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            justify-content: flex-end
+        }
+        .brand-link {
+            font-weight: 800;
+            letter-spacing: .4px;
+            white-space: nowrap
+        }
+        .brand-link span {
+            font-size: 10px;
+            opacity: .7;
+            margin-left: 3px
         }
 
         @media (max-width: 600px) {
@@ -229,6 +243,37 @@
             font-size: 12px;
             color: var(--muted)
         }
+        .site-foot {
+            border-top:1px solid var(--border);
+            margin-top:24px;
+            padding:16px 0 24px;
+            color:var(--muted);
+            font-size:12px
+        }
+        .site-foot .foot-inner {
+            max-width:960px;
+            margin:0 auto;
+            padding:0 18px;
+            display:flex;
+            align-items:center;
+            gap:8px 14px;
+            flex-wrap:wrap
+        }
+        .site-foot .foot-left {
+            display:flex;
+            align-items:center;
+            gap:8px;
+            flex-wrap:wrap
+        }
+        .site-foot svg {
+            width:22px;
+            height:22px;
+            color:var(--text)
+        }
+        .site-foot a {
+            text-decoration:underline;
+            text-underline-offset:2px
+        }
     </style>
     <meta name="description" content="ROMA Lab at Southeast University: next-generation AI for social science, social intelligence and nonlinear data mining."/>
     <link rel="canonical" href="https://roma-ai-lab.github.io/quiz/index.html"/>
@@ -244,12 +289,14 @@
 
     <header class="row">
         <div class="row">
+            <a class="brand-link" href="../index.html">ROMA<span>LAB</span></a>
             <div class="pill">ROMA Lab · CIT</div>
             <div class="pill" id="verTag">v5.3.0</div>
             <div class="pill" id="modeTag">50 题</div>
         </div>
         <div class="row right">
             <button class="btn" id="themeBtn">🌗 主题</button>
+            <a class="btn" href="../index.html">Back to Home</a>
         </div>
     </header>
 
@@ -328,6 +375,17 @@
 
 </div>
 
+<footer role="contentinfo" class="site-foot">
+    <div class="foot-inner">
+        <div class="foot-left">
+            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 1000 1000" focusable="false"><g fill="currentColor" transform="translate(147.24 124) scale(0.928395062) translate(-215 -224)"><path d="M215 1034V588.933C215.000 391.719 382.693 224.000 582.099 224.000C745.144 224.000 923.209 337.602 923.209 510.965C923.209 573.118 896.361 635.594 847.406 677.730C783.927 732.367 694.347 735.934 617.834 753.532C679.447 691.919 749.947 642.425 749.947 546.701C749.947 452.892 670.069 388.599 576.684 388.599C465.486 388.599 379.599 475.862 379.599 588.933V1034Z"/><path d="M617.834 798.000L707.834 762.000L974.834 1034.000L724.834 1034.000Z"/></g></svg>
+            <span>© <span id="year">2026</span> ROMA Lab. All rights reserved.</span>
+            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">备案号：粤ICP备2025495736号</a>
+            <span><img src="/assets/beian.png" height="40" width="36" alt="ICP 备案标识"/><a href="https://beian.mps.gov.cn/#/query/webSearch?code=44030002008688" rel="noreferrer" target="_blank">粤公网安备44030002008688号</a></span>
+        </div>
+    </div>
+</footer>
+
 <div class="modal" id="doneModal">
     <div class="box">
         <div id="t_modal_title" style="font-size:22px;font-weight:800">🎊 恭喜你完成答题！</div>
@@ -342,5 +400,6 @@
 
 <script src="scoring.js"></script>
 <script src="app.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
