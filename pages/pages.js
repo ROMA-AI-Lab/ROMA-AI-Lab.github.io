@@ -926,6 +926,12 @@ async function initPublicationsPage(){
     const items = publications.slice().sort((a,b)=> (Number(b.year||0) - Number(a.year||0)) || String(a.title||'').localeCompare(String(b.title||'')));
     list.innerHTML = items.map(pubHTML).join('');
     wireCopyBib(list);
+    $$('.tag-link', list).forEach(a=>{
+        a.addEventListener('click', (e)=>{
+            e.preventDefault(); e.stopPropagation();
+            window.open('https://roma-ai-lab.site/pages/venues.html', '_blank', 'noopener');
+        });
+    });
 
     const years = Array.from(new Set(publications.map(p=>p.year).filter(Boolean))).sort((a,b)=>b-a);
     $('#pub-all-year').innerHTML = '<option value="">All years</option>' + years.map(y=>`<option>${y}</option>`).join('');

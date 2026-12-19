@@ -1241,6 +1241,14 @@ function renderPubs(){
       </div>`;
     }).join('');
 
+    // ROMA 标签：直接开新页，避免被父级点击逻辑拦截
+    $$('.tag-link', list).forEach(a=>{
+        a.addEventListener('click', (e)=>{
+            e.preventDefault(); e.stopPropagation();
+            window.open('https://roma-ai-lab.site/pages/venues.html', '_blank', 'noopener');
+        });
+    });
+
     // 复制 BibTeX
     $$('.copy-bib', list).forEach(btn=>{
         btn.addEventListener('click', async ()=>{
