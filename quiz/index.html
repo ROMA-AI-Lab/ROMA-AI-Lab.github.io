@@ -47,26 +47,40 @@
             background: var(--panel-2)
         }
 
-        header.row {
-            display: grid;
-            grid-template-columns:1fr auto;
-            gap: 8px;
-            align-items: start
+        .site-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 2px 0 14px;
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 14px
         }
-        header.row > .row:first-child {
+        .head-brand {
+            display: flex;
+            align-items: baseline;
+            gap: 10px;
             min-width: 0
         }
-        header.row .right {
-            justify-self: end;
+        .head-meta {
             display: flex;
             gap: 6px;
-            flex-wrap: wrap;
-            justify-content: flex-end
+            font-size: 12px;
+            color: var(--muted);
+            white-space: nowrap
+        }
+        .head-actions {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex: 0 0 auto
         }
         .brand-link {
             font-weight: 800;
             letter-spacing: .4px;
-            white-space: nowrap
+            white-space: nowrap;
+            text-decoration: none;
+            color: var(--text)
         }
         .brand-link span {
             font-size: 10px;
@@ -78,14 +92,16 @@
             .wrap {
                 padding: 12px
             }
-            header.row .pill {
-                padding: 5px 8px;
-                font-size: 12px
+            .site-head .lbl {
+                display: none
             }
-            header.row #themeBtn {
-                padding: 7px 9px;
+            .head-actions .btn {
+                padding: 6px 9px;
                 font-size: 12px;
                 white-space: nowrap
+            }
+            .head-meta {
+                font-size: 11px
             }
             .hero .row input.btn {
                 min-width: 0;
@@ -93,6 +109,11 @@
             }
             .hero .row .btn {
                 flex: 1 1 auto
+            }
+        }
+        @media (max-width: 380px) {
+            .head-meta {
+                display: none
             }
         }
 
@@ -246,7 +267,7 @@
         .site-foot {
             border-top:1px solid var(--border);
             margin-top:24px;
-            padding:16px 0 24px;
+            padding:18px 0 24px;
             color:var(--muted);
             font-size:12px
         }
@@ -255,20 +276,34 @@
             margin:0 auto;
             padding:0 18px;
             display:flex;
-            align-items:center;
-            gap:8px 14px;
-            flex-wrap:wrap
+            align-items:flex-start;
+            gap:10px
         }
         .site-foot .foot-left {
             display:flex;
             align-items:center;
-            gap:8px;
-            flex-wrap:wrap
+            gap:4px 8px;
+            flex-wrap:wrap;
+            line-height:1.7
         }
-        .site-foot svg {
-            width:22px;
-            height:22px;
+        .site-foot .foot-left > svg {
+            width:20px;
+            height:20px;
+            flex:0 0 auto;
             color:var(--text)
+        }
+        .site-foot .foot-copy,
+        .site-foot .foot-filing {
+            display:inline-block;
+            white-space:nowrap
+        }
+        .site-foot .foot-filing img {
+            display:inline-block;
+            width:1.1em;
+            height:1.1em;
+            object-fit:contain;
+            vertical-align:-0.18em;
+            margin-right:3px
         }
         .site-foot a {
             text-decoration:underline;
@@ -287,16 +322,14 @@
 <body>
 <div class="wrap">
 
-    <header class="row">
-        <div class="row">
+    <header class="site-head">
+        <div class="head-brand">
             <a class="brand-link" href="../index.html">ROMA<span>LAB</span></a>
-            <div class="pill">ROMA Lab · CIT</div>
-            <div class="pill" id="verTag">v5.3.0</div>
-            <div class="pill" id="modeTag">50 题</div>
+            <div class="head-meta"><span id="verTag">v5.3.0</span><span>·</span><span id="modeTag">50 题</span></div>
         </div>
-        <div class="row right">
-            <button class="btn" id="themeBtn">🌗 主题</button>
-            <a class="btn" href="../index.html">Back to Home</a>
+        <div class="head-actions">
+            <button class="btn" id="themeBtn" aria-label="切换主题">🌗<span class="lbl"> 主题</span></button>
+            <a class="btn" href="../index.html"><span class="lbl">← </span>Home</a>
         </div>
     </header>
 
@@ -379,9 +412,9 @@
     <div class="foot-inner">
         <div class="foot-left">
             <svg aria-hidden="true" width="22" height="22" viewBox="0 0 1000 1000" focusable="false"><g fill="currentColor" transform="translate(147.24 124) scale(0.928395062) translate(-215 -224)"><path d="M215 1034V588.933C215.000 391.719 382.693 224.000 582.099 224.000C745.144 224.000 923.209 337.602 923.209 510.965C923.209 573.118 896.361 635.594 847.406 677.730C783.927 732.367 694.347 735.934 617.834 753.532C679.447 691.919 749.947 642.425 749.947 546.701C749.947 452.892 670.069 388.599 576.684 388.599C465.486 388.599 379.599 475.862 379.599 588.933V1034Z"/><path d="M617.834 798.000L707.834 762.000L974.834 1034.000L724.834 1034.000Z"/></g></svg>
-            <span>© <span id="year">2026</span> ROMA Lab. All rights reserved.</span>
-            <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">备案号：粤ICP备2025495736号</a>
-            <span><img src="/assets/beian.png" height="40" width="36" alt="ICP 备案标识"/><a href="https://beian.mps.gov.cn/#/query/webSearch?code=44030002008688" rel="noreferrer" target="_blank">粤公网安备44030002008688号</a></span>
+            <span class="foot-copy">© <span id="year">2026</span> ROMA Lab. All rights reserved.</span>
+            <span class="foot-filing"><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener">备案号：粤ICP备2025495736号</a></span>
+            <span class="foot-filing"><img src="/assets/beian.png" alt="ICP 备案标识"/><a href="https://beian.mps.gov.cn/#/query/webSearch?code=44030002008688" rel="noreferrer" target="_blank">粤公网安备44030002008688号</a></span>
         </div>
     </div>
 </footer>
