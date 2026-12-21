@@ -28,6 +28,12 @@
         .res-card p{margin:0;font-size:.9rem;color:var(--muted);line-height:1.55}
         .res-card .rc-go{margin-top:auto;font-size:.8rem;color:var(--brand)}
         .res-empty{padding:18px;border:1px dashed var(--border);border-radius:14px;color:var(--muted);font-size:.9rem}
+        .res-tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;margin:18px 0 6px;border-bottom:1px solid var(--border);scrollbar-width:thin}
+        .res-tab{flex:none;font-size:.86rem;padding:7px 15px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--muted);cursor:pointer;white-space:nowrap;transition:border-color .15s,color .15s,background .15s}
+        .res-tab:hover{border-color:var(--brand);color:var(--text)}
+        .res-tab[aria-selected="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+        .res-tab .tab-count{font-size:.78rem;opacity:.75;margin-left:5px}
+        .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
     </style>
     <link rel="canonical" href="https://roma-ai-lab.github.io/r/"/>
     <meta property="og:type" content="website"/>
@@ -61,6 +67,7 @@
                 <p class="section-desc">Tutorials, workshops, courses, datasets and open-source projects from ROMA Lab.</p>
             </div>
         </div>
+        <div id="resource-tabs" class="res-tabs" role="tablist" aria-label="Resource categories"></div>
         <div id="resource-groups"></div>
     </div>
 </main>
