@@ -63,17 +63,17 @@
       "external": false
     },
     {
-      "title": "Introduction to Artificial Intelligence",
+      "title": "Introduction to Artificial Intelligence (BJSL0130)",
       "category": "courses",
-      "href": "course-ai-intro.html",
+      "href": "bjsl0130.html",
       "desc": "人工智能通识导论（理工版）— a general-education AI course for first-year science and engineering undergraduates at Southeast University.",
       "badge": "2026 Fall",
       "external": false
     },
     {
-      "title": "Discrete Mathematics",
+      "title": "Discrete Mathematics (BJSL0040)",
       "category": "courses",
-      "href": "course-discrete-math.html",
+      "href": "bjsl0040.html",
       "desc": "离散数学 (BJSL0040) — a foundational course for first-year computer science undergraduates at Southeast University.",
       "badge": "2027 Spring",
       "external": false
