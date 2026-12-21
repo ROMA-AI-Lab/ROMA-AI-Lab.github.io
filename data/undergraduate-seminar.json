@@ -50,10 +50,10 @@
       "time": "19:30–20:30",
       "startsAt": "2026-12-22T19:30:00+08:00",
       "endsAt": "2026-12-22T20:30:00+08:00",
-      "title": "EA-Agent: LLM-Based Entity Alignment",
-      "summary": "Yufan Wen will give a one-hour tutorial on EA-Agent: A Structured Multi-Step Reasoning Agent for Entity Alignment (ACL 2026), covering multi-step tool planning, entropy-based candidate filtering, and reward-guided agent optimization.",
+      "title": "Entity Alignment in the Era of Large Language Models",
+      "summary": "A one-hour, undergraduate-friendly introduction to entity alignment in the era of large language models. Drawing on selected papers, the talk will connect the core ideas behind LLM-based reasoning, tool use, and agentic entity alignment, with an emphasis on intuition rather than a single paper.",
       "speakers": ["Yufan Wen"],
-      "topics": ["Entity alignment", "LLM agents", "Tool planning", "Reward-guided optimization"],
+      "topics": ["Entity alignment", "Large language models", "Reasoning & tools", "LLM agents"],
       "meetingCode": "101456551",
       "meetingUrl": "https://meeting.tencent.com/dm/Lx8RxLYbIohe"
     }
