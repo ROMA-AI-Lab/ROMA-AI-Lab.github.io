@@ -192,6 +192,36 @@ main { padding: 0 0 56px; }
     line-height: 1.55;
 }
 
+.poster-join {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    margin-top: auto;
+    padding: 11px 13px;
+    border: 1px solid var(--brand);
+    border-radius: 12px;
+    background: var(--brand);
+    color: #fff;
+    font-size: .78rem;
+    font-weight: 750;
+    line-height: 1.35;
+    text-align: center;
+    text-decoration: none;
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.poster-join:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 8px 18px color-mix(in oklab, var(--brand) 24%, transparent);
+}
+
+.poster-join small {
+    font-size: .68rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    opacity: .85;
+}
+
 .seminar-archive {
     max-width: 980px;
     padding-top: 38px;
@@ -444,6 +474,7 @@ main { padding: 0 0 56px; }
     .poster-date { padding-bottom: 0; border-bottom: 0; }
     .poster-time { padding: 0; }
     .poster-side p { grid-column: 1 / -1; margin-top: 6px; }
+    .poster-join { grid-column: 1 / -1; margin-top: 8px; }
     .seminar-timeline { max-height: 72vh; }
     .seminar-item { grid-template-columns: 72px minmax(0, 1fr); gap: 18px; }
     .seminar-timeline::before { left: 35px; }

@@ -89,7 +89,12 @@
                     <span>Time</span>
                     <strong>${escapeHTML(session.time || 'To be announced')}</strong>
                 </div>
-                <p>${hasDate ? 'ROMA Lab undergraduate seminar series.' : 'The schedule will be posted once confirmed.'}</p>
+                ${session.meetingUrl
+                    ? `<a class="poster-join" href="${escapeHTML(session.meetingUrl)}" target="_blank" rel="noopener">
+                           <span>Join Tencent Meeting</span>
+                           <small>${escapeHTML(session.meetingCode || '')}</small>
+                       </a>`
+                    : `<p>${hasDate ? 'ROMA Lab undergraduate seminar series.' : 'The schedule will be posted once confirmed.'}</p>`}
             </div>`;
     };
 

@@ -46,14 +46,16 @@
     },
     {
       "sessionNo": 5,
-      "date": null,
-      "time": null,
-      "startsAt": null,
-      "endsAt": null,
-      "title": "Research Update and Discussion",
-      "summary": "A short research update from Xi Yao, followed by discussion of recent reading and open questions.",
-      "speakers": ["Xi Yao"],
-      "topics": ["Research update", "Open discussion"]
+      "date": "2026-12-22",
+      "time": "19:30–20:30",
+      "startsAt": "2026-12-22T19:30:00+08:00",
+      "endsAt": "2026-12-22T20:30:00+08:00",
+      "title": "EA-Agent: LLM-Based Entity Alignment",
+      "summary": "Yufan Wen will give a one-hour tutorial on EA-Agent: A Structured Multi-Step Reasoning Agent for Entity Alignment (ACL 2026), covering multi-step tool planning, entropy-based candidate filtering, and reward-guided agent optimization.",
+      "speakers": ["Yufan Wen"],
+      "topics": ["Entity alignment", "LLM agents", "Tool planning", "Reward-guided optimization"],
+      "meetingCode": "101456551",
+      "meetingUrl": "https://meeting.tencent.com/dm/Lx8RxLYbIohe"
     }
   ]
 }
