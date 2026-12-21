@@ -210,10 +210,6 @@ main { padding: 0 0 56px; }
     transition: transform .2s ease, box-shadow .2s ease;
 }
 
-.poster-join-mobile {
-    display: none;
-}
-
 .poster-join:hover {
     transform: translateY(-1px);
     box-shadow: 0 8px 18px color-mix(in oklab, var(--brand) 24%, transparent);
@@ -467,13 +463,6 @@ main { padding: 0 0 56px; }
     .seminar-hero { padding: 42px 0 32px; }
     .next-seminar { grid-template-columns: 1fr; margin-top: 28px; }
     .poster-main { padding: 24px; }
-    .poster-join-mobile {
-        display: flex;
-        margin: 0 0 18px;
-    }
-    .poster-side > .poster-join {
-        display: none;
-    }
     .poster-side {
         display: grid;
         grid-template-columns: 1fr 1fr;
