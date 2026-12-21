@@ -76,6 +76,12 @@
                     <span class="poster-session">Session ${pad(session.sessionNo)}</span>
                 </div>
                 <h2 id="next-seminar-title">${escapeHTML(session.title)}</h2>
+                ${session.meetingUrl
+                    ? `<a class="poster-join poster-join-mobile" href="${escapeHTML(session.meetingUrl)}" target="_blank" rel="noopener">
+                           <span>Join Tencent Meeting</span>
+                           <small>${escapeHTML(session.meetingCode || '')}</small>
+                       </a>`
+                    : ''}
                 <p class="poster-summary">${escapeHTML(session.summary)}</p>
                 ${renderSpeakers(session.speakers)}
             </div>
