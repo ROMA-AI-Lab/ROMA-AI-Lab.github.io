@@ -1,0 +1,469 @@
+/* Undergraduate Seminar archive — notices only */
+main { padding: 0 0 56px; }
+
+.seminar-hero {
+    max-width: 900px;
+    padding: 58px 0 42px;
+    border-bottom: 1px solid var(--border);
+}
+
+.seminar-kicker {
+    margin-bottom: 12px;
+    color: var(--brand);
+    font-size: .76rem;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+}
+
+.seminar-hero h1 {
+    margin: 0 0 14px;
+    font-size: clamp(2.25rem, 5vw, 3.65rem);
+    line-height: 1.08;
+    letter-spacing: -.035em;
+}
+
+.seminar-lede {
+    max-width: 760px;
+    margin: 0;
+    color: var(--muted);
+    font-size: clamp(1rem, 1.6vw, 1.16rem);
+    line-height: 1.75;
+}
+
+.seminar-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 24px;
+}
+
+.seminar-meta span {
+    padding: 6px 12px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    background: var(--card);
+    color: var(--muted);
+    font-size: .78rem;
+    font-weight: 600;
+}
+
+.seminar-note {
+    max-width: 760px;
+    margin: 22px 0 0;
+    padding-left: 14px;
+    border-left: 2px solid var(--brand);
+    color: var(--muted);
+    font-size: .86rem;
+    line-height: 1.65;
+}
+
+.next-seminar {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 230px;
+    max-width: 980px;
+    margin: 34px 0 0;
+    overflow: hidden;
+    border: 1px solid color-mix(in oklab, var(--brand) 38%, var(--border));
+    border-radius: 22px;
+    background:
+        radial-gradient(circle at 92% 8%, color-mix(in oklab, var(--brand) 16%, transparent), transparent 34%),
+        linear-gradient(135deg, color-mix(in oklab, var(--brand) 8%, var(--card)), var(--card) 58%);
+    box-shadow: var(--shadow-card);
+}
+
+.next-seminar[hidden] {
+    display: none;
+}
+
+.poster-main {
+    padding: 30px 32px 28px;
+}
+
+.poster-kicker {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.poster-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--brand);
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--brand);
+    box-shadow: 0 0 0 4px color-mix(in oklab, var(--brand) 14%, transparent);
+}
+
+.poster-session {
+    color: var(--muted);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.poster-main h2 {
+    max-width: 680px;
+    margin: 0 0 12px;
+    font-size: clamp(1.55rem, 3.2vw, 2.35rem);
+    line-height: 1.18;
+    letter-spacing: -.025em;
+}
+
+.poster-summary {
+    max-width: 690px;
+    margin: 0;
+    color: var(--muted);
+    font-size: .96rem;
+    line-height: 1.7;
+}
+
+.poster-side {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 28px 24px;
+    border-left: 1px solid color-mix(in oklab, var(--brand) 24%, var(--border));
+    background: color-mix(in oklab, var(--brand) 5%, var(--panel));
+}
+
+.poster-date {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+}
+
+.poster-date span,
+.poster-time span {
+    color: var(--brand);
+    font-size: .68rem;
+    font-weight: 800;
+    letter-spacing: .13em;
+    text-transform: uppercase;
+}
+
+.poster-date strong {
+    margin: 4px 0 2px;
+    color: var(--text);
+    font-size: 3rem;
+    font-weight: 650;
+    line-height: 1.05;
+    letter-spacing: -.04em;
+}
+
+.poster-date small {
+    color: var(--muted);
+    font-size: .74rem;
+}
+
+.poster-time {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 18px 0;
+}
+
+.poster-time strong {
+    color: var(--text);
+    font-size: .92rem;
+    font-weight: 650;
+}
+
+.poster-side p {
+    margin: auto 0 0;
+    color: var(--muted);
+    font-size: .74rem;
+    line-height: 1.55;
+}
+
+.seminar-archive {
+    max-width: 980px;
+    padding-top: 38px;
+}
+
+.archive-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.archive-head h2 {
+    margin: 0;
+    font-size: 1.25rem;
+    letter-spacing: -.01em;
+}
+
+.archive-count {
+    color: var(--muted);
+    font-size: .82rem;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: .12em;
+}
+
+.seminar-timeline {
+    position: relative;
+    display: grid;
+    gap: 20px;
+    max-height: min(76vh, 1060px);
+    min-height: 320px;
+    margin: 0;
+    padding: 2px 14px 2px 2px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scroll-snap-type: y proximity;
+    scroll-padding: 12px 0;
+    scrollbar-width: thin;
+    scrollbar-color: color-mix(in oklab, var(--brand) 45%, var(--border)) transparent;
+    list-style: none;
+}
+
+.seminar-timeline:focus-visible {
+    outline: 2px solid var(--brand);
+    outline-offset: 6px;
+    border-radius: 18px;
+}
+
+.seminar-timeline::-webkit-scrollbar {
+    width: 8px;
+}
+
+.seminar-timeline::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.seminar-timeline::-webkit-scrollbar-thumb {
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background: color-mix(in oklab, var(--brand) 45%, var(--border));
+    background-clip: padding-box;
+}
+
+.seminar-timeline::before {
+    content: "";
+    position: absolute;
+    top: 24px;
+    bottom: 24px;
+    left: 47px;
+    width: 1px;
+    background: linear-gradient(180deg, var(--brand), var(--border) 18%, var(--border) 82%, transparent);
+    opacity: .55;
+}
+
+.seminar-item {
+    position: relative;
+    display: grid;
+    grid-template-columns: 96px minmax(0, 1fr);
+    gap: 26px;
+    align-items: start;
+    scroll-snap-align: start;
+}
+
+.seminar-date {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 13px 8px 11px;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    background: var(--panel);
+    color: var(--muted);
+    line-height: 1.1;
+}
+
+.seminar-date::after {
+    content: "";
+    position: absolute;
+    top: 31px;
+    right: -31px;
+    width: 9px;
+    height: 9px;
+    border: 2px solid var(--bg);
+    border-radius: 50%;
+    background: var(--brand);
+    box-shadow: 0 0 0 1px var(--brand);
+}
+
+.date-month {
+    color: var(--brand);
+    font-size: .72rem;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.seminar-date strong {
+    margin: 4px 0 3px;
+    color: var(--text);
+    font-size: 1.72rem;
+    font-weight: 650;
+    font-variant-numeric: tabular-nums;
+}
+
+.date-year {
+    font-size: .7rem;
+    letter-spacing: .06em;
+}
+
+.seminar-card {
+    padding: 24px 26px 22px;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    background: var(--card);
+    box-shadow: var(--shadow-card);
+    transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.seminar-card:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in oklab, var(--brand) 55%, var(--border));
+    box-shadow: var(--shadow-hover);
+}
+
+.seminar-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 11px;
+}
+
+.session-no {
+    color: var(--brand);
+    font-size: .72rem;
+    font-weight: 750;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+}
+
+.session-time {
+    color: var(--muted);
+    font-size: .76rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.seminar-card h3 {
+    margin: 0 0 9px;
+    font-size: clamp(1.08rem, 2vw, 1.3rem);
+    line-height: 1.35;
+    letter-spacing: -.015em;
+}
+
+.seminar-speakers {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px 12px;
+    margin: 0 0 13px;
+}
+
+.speakers-label {
+    color: var(--brand);
+    font-size: .7rem;
+    font-weight: 750;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+
+.seminar-speakers ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.seminar-speakers li {
+    padding: 3px 9px;
+    border: 1px solid color-mix(in oklab, var(--brand) 28%, var(--border));
+    border-radius: 999px;
+    background: color-mix(in oklab, var(--brand) 7%, var(--card));
+    color: var(--text);
+    font-size: .76rem;
+    font-weight: 600;
+    line-height: 1.4;
+}
+
+.seminar-card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: .93rem;
+    line-height: 1.7;
+}
+
+.topic-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 17px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.topic-list li {
+    padding: 4px 9px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--muted);
+    font-size: .72rem;
+    line-height: 1.4;
+}
+
+@media (max-width: 720px) {
+    .seminar-hero { padding: 42px 0 32px; }
+    .next-seminar { grid-template-columns: 1fr; margin-top: 28px; }
+    .poster-main { padding: 24px; }
+    .poster-side {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px 20px;
+        padding: 20px 24px;
+        border-top: 1px solid color-mix(in oklab, var(--brand) 24%, var(--border));
+        border-left: 0;
+    }
+    .poster-date { padding-bottom: 0; border-bottom: 0; }
+    .poster-time { padding: 0; }
+    .poster-side p { grid-column: 1 / -1; margin-top: 6px; }
+    .seminar-timeline { max-height: 72vh; }
+    .seminar-item { grid-template-columns: 72px minmax(0, 1fr); gap: 18px; }
+    .seminar-timeline::before { left: 35px; }
+    .seminar-date::after { right: -23px; }
+    .seminar-card { padding: 20px; }
+    .seminar-date strong { font-size: 1.45rem; }
+}
+
+@media (max-width: 520px) {
+    .seminar-item { grid-template-columns: 1fr; gap: 10px; }
+    .seminar-timeline::before { display: none; }
+    .seminar-date {
+        flex-direction: row;
+        justify-content: flex-start;
+        gap: 7px;
+        width: fit-content;
+        padding: 8px 11px;
+    }
+    .seminar-date strong { margin: 0; font-size: 1rem; }
+    .seminar-date::after { display: none; }
+    .seminar-card-top { align-items: flex-start; }
+    .seminar-card h3 { font-size: 1.08rem; }
+}

@@ -1,0 +1,59 @@
+{
+  "sessions": [
+    {
+      "sessionNo": 1,
+      "date": "2026-10-28",
+      "time": "14:00–14:45",
+      "startsAt": "2026-10-28T14:00:00+08:00",
+      "endsAt": "2026-10-28T14:45:00+08:00",
+      "title": "AI Foundations and Word2Vec",
+      "summary": "A first pass through core AI and machine-learning concepts, a spam-classification case study, and the argument structure of the Word2Vec paper.",
+      "speakers": ["Shurong Liu", "Zihan Zhang"],
+      "topics": ["AI & ML basics", "TF-IDF", "Logistic regression", "Word2Vec"]
+    },
+    {
+      "sessionNo": 2,
+      "date": "2026-11-11",
+      "time": "19:00–20:00",
+      "startsAt": "2026-11-11T19:00:00+08:00",
+      "endsAt": "2026-11-11T20:00:00+08:00",
+      "title": "Machine Learning Foundations",
+      "summary": "Supervised learning, linear regression, gradient descent, and the neural-network training loop, alongside a progress update on the PeerRank research system.",
+      "speakers": ["Shurong Liu", "Zihan Zhang", "Yufan Wen", "Jiaxing Li"],
+      "topics": ["Linear regression", "Gradient descent", "Neural networks", "PeerRank"]
+    },
+    {
+      "sessionNo": 3,
+      "date": "2026-11-27",
+      "time": "19:00–20:00",
+      "startsAt": "2026-11-27T19:00:00+08:00",
+      "endsAt": "2026-11-27T20:00:00+08:00",
+      "title": "MLP, Backpropagation, and Representation Learning",
+      "summary": "From perceptrons and multilayer perceptrons to cross-validation, embeddings, Word2Vec, and the information-theoretic ideas that connect them.",
+      "speakers": ["Zihan Zhang", "Jiaxing Li"],
+      "topics": ["MLP", "Backpropagation", "Cross-validation", "Embeddings"]
+    },
+    {
+      "sessionNo": 4,
+      "date": "2026-12-11",
+      "time": "19:30–20:15",
+      "startsAt": "2026-12-11T19:30:00+08:00",
+      "endsAt": "2026-12-11T20:15:00+08:00",
+      "title": "Transformer Architecture and Self-Attention",
+      "summary": "A guided walkthrough of self-attention, encoder–decoder architectures, positional encoding, and the mathematics behind query, key, and value attention.",
+      "speakers": ["Shurong Liu", "Xi Yao"],
+      "topics": ["Self-attention", "QKV", "Transformer", "Positional encoding"]
+    },
+    {
+      "sessionNo": 5,
+      "date": null,
+      "time": null,
+      "startsAt": null,
+      "endsAt": null,
+      "title": "Research Update and Discussion",
+      "summary": "A short research update from Xi Yao, followed by discussion of recent reading and open questions.",
+      "speakers": ["Xi Yao"],
+      "topics": ["Research update", "Open discussion"]
+    }
+  ]
+}

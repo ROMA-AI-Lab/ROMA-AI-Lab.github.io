@@ -16,6 +16,11 @@
       "desc": "Teaching materials, lectures and tutorials for courses."
     },
     {
+      "id": "seminars",
+      "title": "Seminars",
+      "desc": "Notices and topic summaries from student-led seminar series."
+    },
+    {
       "id": "projects",
       "title": "Projects",
       "desc": "Open-source projects and research systems from ROMA Lab."
@@ -76,6 +81,14 @@
       "href": "bjsl0040.html",
       "desc": "离散数学 (BJSL0040) — a foundational course for first-year computer science undergraduates at Southeast University.",
       "badge": "2027 Spring",
+      "external": false
+    },
+    {
+      "title": "Undergraduate Seminar",
+      "category": "seminars",
+      "href": "undergraduate-seminar.html",
+      "desc": "A notice archive for the ROMA Lab undergraduate seminar series, with dates and short summaries of completed sessions.",
+      "badge": "4 sessions",
       "external": false
     },
     {
