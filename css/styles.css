@@ -83,22 +83,22 @@ a {
 }
 
 .light {
-    --bg: #ffffff;
-    --panel: #f8fafc;
+    --bg: #f4f6fa;
+    --panel: #fafbfd;
     --panel-2: #eef2f7;
     --text: #0f172a;
     --muted: #475569;
-    --brand: #3b82f6;
-    --brand-2: #22c55e;
-    --ring: #3b82f655;
+    --brand: #0f766e;
+    --brand-2: #16a34a;
+    --ring: #0f766e55;
     --card: #ffffff;
     --shadow: 0 8px 24px rgba(15, 23, 42, .12);
-    --border: #e5e7eb;
+    --border: #dde4ee;
     --code: #0f172a;
-    --bg-card: rgba(255, 255, 255, 0.72);
-    --border-color: rgba(0, 0, 0, 0.08);
-    --shadow-card: 0 4px 16px rgba(15, 23, 42, 0.15);
-    --shadow-hover: 0 8px 24px rgba(15, 23, 42, 0.22);
+    --bg-card: rgba(255, 255, 255, 0.88);
+    --border-color: rgba(15, 23, 42, 0.10);
+    --shadow-card: 0 6px 20px rgba(15, 23, 42, 0.10);
+    --shadow-hover: 0 12px 32px rgba(15, 23, 42, 0.18);
 }
 
 /* Smooth theme switching */
@@ -378,6 +378,11 @@ header.site-header {
     background: radial-gradient(1200px 600px at 50% -10%, color-mix(in oklab, var(--brand) 18%, transparent) 0%, transparent 60%),
     linear-gradient(180deg, var(--panel), var(--bg));
     border-bottom: 1px solid var(--border)
+}
+.light .hero {
+    background: radial-gradient(900px 480px at 22% -8%, color-mix(in oklab, var(--brand) 12%, transparent) 0%, transparent 62%),
+    radial-gradient(820px 460px at 88% 4%, color-mix(in oklab, var(--brand-2) 10%, transparent) 0%, transparent 60%),
+    linear-gradient(180deg, var(--panel), var(--bg));
 }
 
 .hero-wrap {
@@ -1724,8 +1729,8 @@ dialog.lightbox img {
 /* Neon underline adapt for light theme */
 .light .video-title::after,
 .light .person-name::after {
-    background: linear-gradient(90deg, #0078a6, transparent 70%);
-    box-shadow: 0 0 8px rgba(0, 120, 166, .25);
+    background: linear-gradient(90deg, var(--brand), transparent 70%);
+    box-shadow: 0 0 8px color-mix(in oklab, var(--brand) 25%, transparent);
     opacity: .95;
 }
 
@@ -1823,8 +1828,8 @@ dialog.lightbox img {
 /* 亮色主题下的可读性优化（沿用你现有 video/people 的逻辑） */
 .light .project-title::after,
 .light .life-title::after {
-    background: linear-gradient(90deg, #0078a6, transparent 70%);
-    box-shadow: 0 0 8px rgba(0, 120, 166, .25);
+    background: linear-gradient(90deg, var(--brand), transparent 70%);
+    box-shadow: 0 0 8px color-mix(in oklab, var(--brand) 25%, transparent);
     opacity: .95;
 }
 
@@ -1937,8 +1942,8 @@ dialog.lightbox img {
 }
 
 .light :is(.project-title, .life-title, .person-name)::after {
-    background: linear-gradient(90deg, #0078a6, transparent 70%);
-    box-shadow: 0 0 8px rgba(0, 120, 166, .25);
+    background: linear-gradient(90deg, var(--brand), transparent 70%);
+    box-shadow: 0 0 8px color-mix(in oklab, var(--brand) 25%, transparent);
     opacity: .95;
 }
 
