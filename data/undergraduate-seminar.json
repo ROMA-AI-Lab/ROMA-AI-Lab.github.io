@@ -46,10 +46,10 @@
     },
     {
       "sessionNo": 5,
-      "date": "2026-12-22",
+      "date": "2026-12-29",
       "time": "19:30–20:30",
-      "startsAt": "2026-12-22T19:30:00+08:00",
-      "endsAt": "2026-12-22T20:30:00+08:00",
+      "startsAt": "2026-12-29T19:30:00+08:00",
+      "endsAt": "2026-12-29T20:30:00+08:00",
       "title": "Entity Alignment in the Era of Large Language Models",
       "summary": "A one-hour, undergraduate-friendly introduction to entity alignment in the era of large language models. Drawing on selected papers, the talk will connect the core ideas behind LLM-based reasoning, tool use, and agentic entity alignment, with an emphasis on intuition rather than a single paper.",
       "speakers": ["Yufan Wen"],
