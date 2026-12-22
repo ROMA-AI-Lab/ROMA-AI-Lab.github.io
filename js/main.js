@@ -1217,7 +1217,9 @@ function renderPubs(){
         const authorsText = Array.isArray(p.authors) ? p.authors.join(', ')
             : (typeof p.authors === 'string' ? p.authors : '');
         const yearTag = p.year ? `<span class="tag">${p.year}</span>` : '';
-        const ccf = p.ccf ? `· <span class="tag">${p.ccf}</span>` : '';
+        // 2026-12-22 孙教授定：只标 CCF A；CCF B/C 等级不显示（保留 CCF T* 期刊分区与 CORE/CORA A*）
+        const ccfRaw = String(p.ccf || '').trim();
+        const ccf = (ccfRaw && !/^CCF\s+[BC]$/i.test(ccfRaw)) ? `· <span class="tag">${ccfRaw}</span>` : '';
         const roma = p.roma ? `· <a class="tag tag-link" href="https://roma-ai-lab.site/pages/venues.html" target="_blank" rel="noopener" title="ROMA Rank">ROMA ${p.roma}</a>` : '';
         const note = p.note ? `· <span class="tag">${p.note}</span>` : '';
         const abstract = p.abstract ? `<p class="pub-abstract">${p.abstract}</p>` : '';
