@@ -11,5 +11,5 @@ main{padding:32px 0}
 .prose h2{font-size:1.2rem;margin:26px 0 10px}
 .prose p{margin:0 0 14px;color:var(--muted)}
 .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-.cover{width:100%;max-width:760px;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--border);border-radius:14px;margin-top:22px;background:var(--card)}
+.cover{display:block;width:auto;max-width:100%;max-height:560px;height:auto;margin:22px auto 0;border:1px solid var(--border);border-radius:14px;background:var(--card)}
 .back{margin-top:34px}
