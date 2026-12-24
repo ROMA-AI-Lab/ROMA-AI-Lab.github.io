@@ -1,6 +1,10 @@
 {
   "items": [
     {
+      "date": "2026-12-24",
+      "text": "ROMA Lab open-sourced <a href=\"https://github.com/ROMA-AI-Lab/paper-audit\" target=\"_blank\" rel=\"noopener\"><b>paper-audit</b></a>, a forensic integrity auditor for ML/CS papers that catches fabricated curves, manipulated baselines and table errors before reviewers do. <a href=\"/r/paper-audit.html\">Learn more →</a>"
+    },
+    {
       "date": "2026-12-18",
       "text": "ROMA Lab launched <a href=\"pages/venues.html\" target=\"_blank\" rel=\"noopener\"><b>ROMA Rank</b></a>, a curated catalogue of conferences and journals reflecting ROMA Lab's own judgment of venue quality, for students and collaborators."
     },

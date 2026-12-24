@@ -114,6 +114,14 @@
       "desc": "Analyzing user behavior and interactions in dynamic social flows with LLMs and hypergraphs.",
       "badge": "Personality",
       "external": false
+    },
+    {
+      "title": "paper-audit",
+      "category": "projects",
+      "href": "paper-audit.html",
+      "desc": "Open-source forensic integrity auditor for ML/CS papers — catches fabricated curves, manipulated baselines and table errors before reviewers do.",
+      "badge": "Open Source",
+      "external": false
     }
   ]
 }
